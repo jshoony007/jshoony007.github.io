@@ -40,16 +40,21 @@
   .stat .lbl{font-size:11px;letter-spacing:1px;color:#6f6b62;}
 
   /* ── LIST ── */
-  .list{max-width:1000px;margin:0 auto;padding:0 40px 90px;}
-  .list-head{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;border-bottom:1px solid #161a16;padding-bottom:16px;margin-bottom:28px;}
-  .filters{display:flex;gap:8px;flex-wrap:wrap;}
-  .f{font:inherit;font-size:12px;letter-spacing:1px;color:#8a867c;background:transparent;border:1px solid #232823;padding:7px 14px;cursor:pointer;transition:color .2s,border-color .2s,background .2s;}
-  .f i{font-style:normal;color:#5d5a52;margin-left:6px;}
-  .f:hover{color:#f0ece4;border-color:#3a403a;}
-  .f.active{color:#080a08;background:#f0ece4;border-color:#f0ece4;}
-  .f.active i{color:#55524a;}
-  .list-head span{font-size:11px;color:#6f6b62;letter-spacing:1px;}
-  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:20px;}
+  .list{max-width:1100px;margin:0 auto;padding:0 40px 90px;}
+  .layout{display:grid;grid-template-columns:190px 1fr;gap:40px;align-items:start;}
+  .side{position:sticky;top:84px;display:flex;flex-direction:column;border-left:1px solid #161a16;}
+  .side-label{font-size:10px;letter-spacing:3px;color:#5d5a52;padding:0 0 12px 18px;text-transform:uppercase;}
+  .menu{font:inherit;text-align:left;background:transparent;border:0;border-left:2px solid transparent;margin-left:-1px;
+    color:#8a867c;font-size:14px;letter-spacing:1px;padding:12px 18px;cursor:pointer;display:flex;justify-content:space-between;gap:10px;transition:color .2s,border-color .2s,background .2s;}
+  .menu i{font-style:normal;font-size:11px;color:#5d5a52;}
+  .menu:hover{color:#f0ece4;background:#0c0f0c;}
+  .menu.active{color:#f0ece4;border-left-color:#f0ece4;background:#0c0f0c;}
+  .menu[data-v="garage"].active{border-left-color:#e8620a;}
+  .view-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-bottom:1px solid #161a16;padding-bottom:14px;margin-bottom:24px;}
+  .view-head h2{font-family:'Noto Serif KR',serif;font-size:20px;font-weight:700;}
+  .view-head a{font-size:12px;letter-spacing:1px;color:#e8620a;text-decoration:none;}
+  .view-head a:hover{text-decoration:underline;}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:20px;}
   .card{display:flex;flex-direction:column;background:#0c0f0c;border:1px solid #171b17;border-top:2px solid var(--c);
     text-decoration:none;transition:transform .35s,border-color .35s,box-shadow .35s;}
   .card:hover{transform:translateY(-4px);border-color:var(--c);box-shadow:0 14px 34px rgba(0,0,0,.45);}
@@ -90,6 +95,12 @@
     .hero{padding:80px 20px 48px;}
     .stats{grid-template-columns:1fr 1fr;}
     .list{padding:0 20px 64px;}
+    .layout{grid-template-columns:1fr;gap:20px;}
+    .side{position:static;flex-direction:row;border-left:0;border-bottom:1px solid #161a16;}
+    .side-label{display:none;}
+    .menu{flex:1;border-left:0;border-bottom:2px solid transparent;margin:0 0 -1px;justify-content:center;padding:12px 10px;}
+    .menu.active{border-bottom-color:#f0ece4;}
+    .menu[data-v="garage"].active{border-bottom-color:#e8620a;}
   }
 </style>
 </head>
@@ -97,7 +108,7 @@
 
 <nav class="nav">
   <a class="nav-logo" href="/">VERACRUZ</a>
-  <div class="nav-links"><a href="#records">기록</a><a href="/veracruz/garage/">스쿠터 관리</a></div>
+  <div class="nav-links"><a href="/">라이딩 기록</a><a href="#garage">스쿠터 관리</a></div>
 </nav>
 
 <header class="hero">
@@ -105,7 +116,7 @@
   <h1>베트남을 달리는<br>40대의 기록</h1>
   <p>호치민을 베이스캠프 삼아 달린 길과, 그 길을 함께한 스쿠터의 정비 기록을 사진과 짧은 글로 남깁니다.</p>
   <div class="stats">
-    <div class="stat"><span class="val">3</span><span class="lbl">탐방 기록</span></div>
+    <div class="stat"><span class="val">3</span><span class="lbl">라이딩 기록</span></div>
     <div class="stat"><span class="val">2</span><span class="lbl">정비 기록</span></div>
     <div class="stat"><span class="val">367km</span><span class="lbl">누적 거리</span></div>
     <div class="stat"><span class="val">2026.04</span><span class="lbl">시작</span></div>
@@ -113,28 +124,17 @@
 </header>
 
 <main class="list" id="records">
-  <div class="list-head">
-    <div class="filters" role="group" aria-label="기록 종류">
-      <button class="f active" type="button" data-f="all">전체<i>5</i></button>
-      <button class="f" type="button" data-f="ride">라이딩<i>3</i></button>
-      <button class="f" type="button" data-f="garage">스쿠터 관리<i>2</i></button>
-    </div>
-    <span>최신순</span>
-  </div>
-
-  <div class="grid">
-
-    <a class="card garage" data-type="garage" href="/veracruz/garage/002-engine-oil/" style="--c:#e8620a;--bg:#fff0e8;">
-      <div class="card-body">
-        <div class="badges"><span class="badge">Maintenance #002</span><span class="cat">Pre-Tour</span></div>
-        <div class="odo">29,911<small>KM</small></div>
-        <h3>엔진오일 교환 +<br>구동계 전체 점검</h3>
-        <p class="sub">투어 출발 1주일 전 점검 — 출발 전 정비 완료.</p>
-        <div class="meta"><span>2026.07.14</span><span>Tân Phước</span><span><b>300,000동</b></span></div>
-      </div>
-    </a>
-
-    <a class="card" data-type="ride" href="/veracruz/03-golf/" style="--c:#7ec87e;--bg:#1a3a1a;">
+ <div class="layout">
+  <nav class="side" aria-label="메뉴">
+    <div class="side-label">Menu</div>
+    <button class="menu active" type="button" data-v="ride">라이딩 기록<i>3</i></button>
+    <button class="menu" type="button" data-v="garage">스쿠터 관리<i>2</i></button>
+  </nav>
+  <div class="views">
+    <section class="view" id="v-ride">
+      <div class="view-head"><h2>라이딩 기록</h2></div>
+      <div class="grid">
+  <a class="card" data-type="ride" href="/veracruz/03-golf/" style="--c:#7ec87e;--bg:#1a3a1a;">
       <img src="/assets/veracruz/ep03/00.jpg" width="1200" height="541" alt="사이공강과 호치민 스카이라인이 보이는 드라이빙 레인지" loading="lazy" decoding="async">
       <div class="card-body">
         <div class="badges"><span class="badge">VERACRUZ #03</span><span class="cat">도심 · City</span></div>
@@ -144,18 +144,7 @@
         <div class="meta"><span>2026.06.07</span><span>호치민 2군·5군</span><span><b>약 27km</b></span></div>
       </div>
     </a>
-
-    <a class="card garage" data-type="garage" href="/veracruz/garage/001-rear-brake/" style="--c:#e8620a;--bg:#fff0e8;">
-      <div class="card-body">
-        <div class="badges"><span class="badge">Maintenance #001</span><span class="cat">Brake</span></div>
-        <div class="odo">29,300<small>KM</small></div>
-        <h3>뒷 브레이크<br>패드 교환</h3>
-        <p class="sub">뒷 브레이크 소음 → 패드 마모 확인 후 교환.</p>
-        <div class="meta"><span>2026.05.31</span><span>Tân Phước</span><span><b>150,000동</b></span></div>
-      </div>
-    </a>
-
-    <a class="card" data-type="ride" href="/veracruz/02-mytho/" style="--c:#7ecfea;--bg:#12475c;">
+  <a class="card" data-type="ride" href="/veracruz/02-mytho/" style="--c:#7ecfea;--bg:#12475c;">
       <img src="/assets/veracruz/ep02/00.jpg" width="1200" height="541" alt="미토 라이딩 대표 사진" loading="lazy" decoding="async">
       <div class="card-body">
         <div class="badges"><span class="badge">VERACRUZ #02</span><span class="cat">메콩델타</span></div>
@@ -165,8 +154,7 @@
         <div class="meta"><span>2026.05.24</span><span>미토, 띠엔장성</span><span>편도 <b>70km</b></span></div>
       </div>
     </a>
-
-    <a class="card" data-type="ride" href="/veracruz/01-caibe/" style="--c:#c8a96e;--bg:#4a3d22;">
+  <a class="card" data-type="ride" href="/veracruz/01-caibe/" style="--c:#c8a96e;--bg:#4a3d22;">
       <img src="/assets/veracruz/ep01/00.jpg" width="1200" height="540" alt="메콩강과 강변 풍경" loading="lazy" decoding="async">
       <div class="card-body">
         <div class="badges"><span class="badge">VERACRUZ #01</span><span class="cat">메콩델타</span></div>
@@ -176,8 +164,33 @@
         <div class="meta"><span>2026.04.24</span><span>띠엔장성</span><span>편도 <b>100km+</b></span></div>
       </div>
     </a>
-
+      </div>
+    </section>
+    <section class="view" id="v-garage" hidden>
+      <div class="view-head"><h2>스쿠터 관리</h2><a href="/veracruz/garage/">주행거리 타임라인 →</a></div>
+      <div class="grid">
+  <a class="card garage" data-type="garage" href="/veracruz/garage/002-engine-oil/" style="--c:#e8620a;--bg:#fff0e8;">
+      <div class="card-body">
+        <div class="badges"><span class="badge">Maintenance #002</span><span class="cat">Pre-Tour</span></div>
+        <div class="odo">29,911<small>KM</small></div>
+        <h3>엔진오일 교환 +<br>구동계 전체 점검</h3>
+        <p class="sub">투어 출발 1주일 전 점검 — 출발 전 정비 완료.</p>
+        <div class="meta"><span>2026.07.14</span><span>Tân Phước</span><span><b>300,000동</b></span></div>
+      </div>
+    </a>
+  <a class="card garage" data-type="garage" href="/veracruz/garage/001-rear-brake/" style="--c:#e8620a;--bg:#fff0e8;">
+      <div class="card-body">
+        <div class="badges"><span class="badge">Maintenance #001</span><span class="cat">Brake</span></div>
+        <div class="odo">29,300<small>KM</small></div>
+        <h3>뒷 브레이크<br>패드 교환</h3>
+        <p class="sub">뒷 브레이크 소음 → 패드 마모 확인 후 교환.</p>
+        <div class="meta"><span>2026.05.31</span><span>Tân Phước</span><span><b>150,000동</b></span></div>
+      </div>
+    </a>
+      </div>
+    </section>
   </div>
+ </div>
 </main>
 
 <footer>
@@ -187,16 +200,18 @@
 
 <script>
 (function () {
-  var btns = document.querySelectorAll('.f');
-  var cards = document.querySelectorAll('.grid .card');
-  function apply(f) {
-    btns.forEach(function (b) { b.classList.toggle('active', b.dataset.f === f); });
-    cards.forEach(function (c) { c.hidden = !(f === 'all' || c.dataset.type === f); });
-    try { history.replaceState(null, '', f === 'all' ? location.pathname : '#' + f); } catch (e) {}
+  var btns = document.querySelectorAll('.menu');
+  var views = { ride: document.getElementById('v-ride'), garage: document.getElementById('v-garage') };
+  function show(v) {
+    btns.forEach(function (b) { b.classList.toggle('active', b.dataset.v === v); });
+    Object.keys(views).forEach(function (k) { views[k].hidden = k !== v; });
+    try { history.replaceState(null, '', v === 'ride' ? location.pathname : '#garage'); } catch (e) {}
   }
-  btns.forEach(function (b) { b.addEventListener('click', function () { apply(b.dataset.f); }); });
-  var h = location.hash.replace('#', '');
-  if (h === 'ride' || h === 'garage') apply(h);
+  btns.forEach(function (b) { b.addEventListener('click', function () { show(b.dataset.v); }); });
+  document.querySelectorAll('a[href="#garage"]').forEach(function (a) {
+    a.addEventListener('click', function (e) { e.preventDefault(); show('garage'); document.getElementById('records').scrollIntoView(); });
+  });
+  if (location.hash === '#garage') show('garage');
 })();
 </script>
 
