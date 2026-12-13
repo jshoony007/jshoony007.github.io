@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>스쿠터 관리 — 엔진오일 교환 + 구동계 점검 | VERACRUZ</title>
+<meta name="description" content="엔진오일 교환 + 구동계 점검 · 29,911km · 300,000동 · 투어 출발 전 점검">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="VERACRUZ">
+<meta property="og:title" content="스쿠터 관리 — 엔진오일 교환 + 구동계 점검 | VERACRUZ">
+<meta property="og:description" content="엔진오일 교환 + 구동계 점검 · 29,911km · 300,000동 · 투어 출발 전 점검">
+<meta property="og:image" content="https://jshoony007.github.io/assets/veracruz/garage/002/00.jpg">
+<meta property="og:url" content="https://jshoony007.github.io/veracruz/garage/002-engine-oil/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://jshoony007.github.io/veracruz/garage/002-engine-oil/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=DM+Mono:wght@400;500&family=Bebas+Neue&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg:#f4f1eb; --bg2:#eceae3; --surface:#ffffff; --border:#d8d4c8;
+  --text:#1a1814; --text2:#6b6558; --text3:#9a9388;
+  --accent:#e8620a; --accent2:#f5a623; --accent-light:#fff3e8;
+  --green:#2d7a4f; --green-light:#e8f5ee;
+  --blue:#1a3d6e; --blue-light:#e8f0fa;
+  --mono:'DM Mono',monospace; --sans:'Noto Sans KR',sans-serif; --display:'Bebas Neue',sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:var(--sans);background:var(--bg);color:var(--text);}
+
+.site-header{background:var(--text);padding:12px 40px;display:flex;align-items:center;gap:16px;}
+.site-logo{font-family:var(--display);font-size:22px;letter-spacing:4px;color:#fff;}
+.site-divider{width:1px;height:18px;background:#444;}
+.site-section{font-family:var(--mono);font-size:11px;letter-spacing:2px;color:var(--accent2);text-transform:uppercase;}
+
+.hero{background:#0f1e0f;padding:48px 40px 40px;position:relative;overflow:hidden;}
+.hero::before{content:'PRE-TOUR';position:absolute;right:-20px;top:-10px;font-family:var(--display);font-size:120px;color:rgba(255,255,255,0.04);letter-spacing:8px;pointer-events:none;white-space:nowrap;}
+.hero-tag{display:inline-block;background:var(--green);color:#fff;font-family:var(--mono);font-size:10px;letter-spacing:3px;padding:4px 12px;border-radius:2px;margin-bottom:16px;text-transform:uppercase;}
+.hero-title{font-size:13px;color:rgba(255,255,255,0.5);letter-spacing:1px;margin-bottom:4px;}
+.hero-main{font-family:var(--display);font-size:48px;letter-spacing:2px;color:#fff;line-height:1.1;margin-bottom:6px;}
+.hero-main span{color:var(--accent2);}
+.hero-sub{font-size:11px;color:rgba(255,255,255,0.4);letter-spacing:2px;font-family:var(--mono);}
+
+.tour-banner{background:var(--accent);padding:14px 40px;display:flex;align-items:center;gap:16px;}
+.tour-icon{font-size:18px;}
+.tour-text{font-family:var(--mono);font-size:11px;letter-spacing:2px;color:#fff;text-transform:uppercase;}
+.tour-route{font-size:13px;font-weight:700;color:#fff;margin-left:auto;}
+
+.stats-row{background:var(--text);display:flex;padding:0 40px;}
+.stat-item{padding:20px 32px 20px 0;border-right:1px solid #333;margin-right:32px;flex-shrink:0;}
+.stat-item:last-child{border-right:none;}
+.stat-label{font-family:var(--mono);font-size:9px;letter-spacing:2px;color:var(--text3);text-transform:uppercase;margin-bottom:4px;}
+.stat-value{font-family:var(--display);font-size:28px;letter-spacing:2px;color:var(--accent2);}
+.stat-unit{font-size:11px;color:#666;font-family:var(--mono);margin-left:4px;}
+.stat-note{font-size:10px;color:#555;font-family:var(--mono);margin-top:2px;}
+
+.main{max-width:1100px;margin:0 auto;padding:40px;}
+
+.section-divider{display:flex;align-items:center;gap:16px;margin-bottom:28px;}
+.divider-label{font-family:var(--display);font-size:18px;letter-spacing:3px;color:var(--text);white-space:nowrap;}
+.divider-line{flex:1;height:1px;background:var(--border);}
+.divider-num{font-family:var(--mono);font-size:10px;color:var(--text3);letter-spacing:2px;}
+
+.top-grid{display:grid;grid-template-columns:320px 1fr;gap:24px;margin-bottom:40px;align-items:start;}
+.odo-card{background:var(--surface);border:1px solid var(--border);border-radius:6px;overflow:hidden;}
+.odo-img{width:100%;height:210px;object-fit:cover;object-position:center;display:block;}
+.odo-body{padding:16px;background:var(--text);}
+.odo-km{font-family:var(--display);font-size:34px;letter-spacing:3px;color:var(--accent2);}
+.odo-label{font-family:var(--mono);font-size:9px;letter-spacing:2px;color:#555;text-transform:uppercase;margin-top:2px;}
+.odo-note{font-size:11px;color:#888;margin-top:8px;line-height:1.6;font-family:var(--mono);border-top:1px solid #333;padding-top:10px;}
+
+.work-log{display:flex;flex-direction:column;border:1px solid var(--border);border-radius:6px;overflow:hidden;background:var(--surface);}
+.log-row{display:grid;grid-template-columns:44px 1fr 2.5fr 150px;align-items:stretch;border-bottom:1px solid var(--border);}
+.log-row:last-child{border-bottom:none;}
+.log-row.header{background:var(--text);}
+.log-header-cell{font-family:var(--mono);font-size:9px;letter-spacing:2px;color:var(--text3);text-transform:uppercase;padding:10px 14px;}
+.log-num{display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:11px;color:var(--text3);background:var(--bg);border-right:1px solid var(--border);padding:16px 0;}
+.log-item-name{display:flex;align-items:center;padding:14px;font-size:13px;font-weight:600;border-right:1px solid var(--border);gap:10px;}
+.log-item-icon{width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;flex-shrink:0;}
+.log-item-icon.orange{background:var(--accent-light);}
+.log-item-icon.green{background:var(--green-light);}
+.log-desc{display:flex;align-items:center;padding:14px;font-size:12px;color:var(--text2);line-height:1.65;border-right:1px solid var(--border);}
+.log-status{display:flex;align-items:center;justify-content:center;padding:14px;}
+.badge{display:inline-flex;align-items:center;font-family:var(--mono);font-size:10px;letter-spacing:1px;padding:4px 10px;border-radius:2px;font-weight:500;}
+.badge.replaced{background:#fff0e8;color:var(--accent);border:1px solid #f5c4a0;}
+.badge.partial{background:#fffbe8;color:#8a6800;border:1px solid #e8d080;}
+
+.steps-grid-top{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:16px;}
+.steps-grid-bot{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:40px;}
+.step-card{background:var(--surface);border:1px solid var(--border);border-radius:6px;overflow:hidden;position:relative;}
+.step-img{width:100%;height:170px;object-fit:cover;display:block;}
+.step-body{padding:13px;}
+.step-num{font-family:var(--mono);font-size:9px;letter-spacing:2px;color:var(--accent);margin-bottom:3px;text-transform:uppercase;}
+.step-num.g{color:var(--green);}
+.step-title{font-size:13px;font-weight:600;margin-bottom:3px;}
+.step-desc{font-size:11px;color:var(--text2);line-height:1.6;}
+.step-bar{position:absolute;top:0;left:0;right:0;height:3px;background:var(--accent);}
+.step-bar.g{background:var(--green);}
+
+/* 사용 오일: 오일통만 세로로 강조 */
+.oil-section{display:grid;grid-template-columns:200px 1fr;gap:24px;margin-bottom:40px;}
+.oil-photo-card{background:var(--surface);border:1px solid var(--border);border-radius:6px;overflow:hidden;}
+.oil-photo{width:100%;height:100%;min-height:260px;object-fit:contain;background:#e8f0f8;display:block;}
+.oil-info{background:var(--surface);border:1px solid var(--border);border-radius:6px;overflow:hidden;}
+.oil-info-header{background:var(--blue);padding:16px 20px;}
+.oil-info-title{font-family:var(--mono);font-size:10px;letter-spacing:2px;color:#88aadd;text-transform:uppercase;margin-bottom:4px;}
+.oil-info-name{font-family:var(--display);font-size:26px;letter-spacing:2px;color:#fff;}
+.oil-specs{padding:20px;display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+.oil-spec-item{padding:14px;background:var(--bg);border-radius:4px;border:1px solid var(--border);}
+.oil-spec-label{font-family:var(--mono);font-size:9px;letter-spacing:2px;color:var(--text3);text-transform:uppercase;margin-bottom:4px;}
+.oil-spec-val{font-size:16px;font-weight:700;color:var(--text);}
+.oil-spec-sub{font-size:11px;color:var(--text2);margin-top:2px;}
+.oil-feel{margin:0 20px 20px;padding:12px 16px;background:var(--blue-light);border-left:3px solid var(--blue);border-radius:0 4px 4px 0;font-size:12px;color:var(--blue);line-height:1.65;}
+
+.cost-section{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-bottom:40px;}
+.cost-card{background:var(--surface);border:1px solid var(--border);border-radius:6px;overflow:hidden;}
+.cost-card-header{background:var(--text);padding:14px 20px;}
+.cost-card-title{font-family:var(--mono);font-size:10px;letter-spacing:2px;color:var(--accent2);text-transform:uppercase;}
+.cost-body{padding:20px;}
+.cost-line{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid var(--bg2);font-size:13px;}
+.cost-line:last-child{border-bottom:none;}
+.cost-line-name{color:var(--text2);}
+.cost-line-val{font-family:var(--mono);font-weight:500;}
+.cost-total{display:flex;justify-content:space-between;align-items:center;padding:14px 0 0;border-top:2px solid var(--accent);margin-top:4px;}
+.cost-total-label{font-size:12px;font-weight:700;letter-spacing:1px;}
+.cost-total-val{font-family:var(--display);font-size:28px;letter-spacing:1px;color:var(--accent);}
+.memo-card{background:var(--surface);border:1px solid var(--border);border-radius:6px;padding:24px;}
+.memo-title{font-family:var(--mono);font-size:9px;letter-spacing:3px;color:var(--accent);text-transform:uppercase;margin-bottom:16px;}
+.memo-item{display:flex;gap:12px;padding:10px 0;border-bottom:1px solid var(--bg2);font-size:13px;color:var(--text2);line-height:1.6;}
+.memo-item:last-child{border-bottom:none;}
+.memo-dot{width:6px;height:6px;background:var(--green);border-radius:50%;flex-shrink:0;margin-top:7px;}
+
+footer{background:var(--text);padding:28px 40px;display:flex;align-items:center;justify-content:space-between;}
+.footer-logo{font-family:var(--display);font-size:18px;letter-spacing:4px;color:#fff;}
+.footer-series{font-family:var(--mono);font-size:10px;letter-spacing:2px;color:#555;}
+.footer-ready{font-family:var(--mono);font-size:10px;letter-spacing:1px;color:var(--green);}
+
+  /* blog: footer nav */
+  footer{flex-wrap:wrap;row-gap:14px;}
+  .footer-nav{flex:0 0 100%;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 28px;border-top:1px solid #333;margin-top:6px;padding-top:16px;}
+  .footer-nav a{font-family:var(--mono);font-size:11px;letter-spacing:1px;color:#8a8478;text-decoration:none;padding:4px 0;}
+  .footer-nav a:hover,.footer-nav a[aria-current]{color:var(--accent2);}
+  .site-header a{text-decoration:none;}
+
+  /* blog: 모바일 (원본에는 반응형 CSS가 없었음) */
+  @media(max-width:860px){
+    .steps-grid,.steps-grid-top,.steps-grid-bot{grid-template-columns:repeat(auto-fit,minmax(240px,1fr));}
+  }
+  @media(max-width:700px){
+    .site-header{padding:12px 20px;flex-wrap:wrap;gap:8px 16px;}
+    .hero{padding:36px 20px 30px;}
+    .hero-main{font-size:36px;}
+    .stats-row{flex-wrap:wrap;padding:0 20px;}
+    .stat-item{padding:14px 20px 14px 0;margin-right:20px;border-right:none;}
+    .main{padding:28px 20px;}
+    .shop-section,.top-grid,.cost-section,.oil-section{grid-template-columns:1fr;}
+    .shop-photo img{height:220px;}
+    .oil-photo{min-height:0;height:340px;}
+    .tour-banner{flex-wrap:wrap;padding:14px 20px;}
+    .tour-route{margin-left:0;width:100%;}
+    .log-row{grid-template-columns:40px 1fr auto;}
+    .log-row.header{display:none;}
+    .log-num{grid-column:1;grid-row:1;}
+    .log-item-name{grid-column:2;grid-row:1;border-right:none;}
+    .log-status{grid-column:3;grid-row:1;}
+    .log-desc{grid-column:1 / -1;grid-row:2;border-right:none;border-top:1px solid var(--border);}
+    footer{flex-direction:column;padding:24px 20px;text-align:center;}
+  }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <a class="site-logo" href="/">VERACRUZ</a>
+  <div class="site-divider"></div>
+  <a class="site-section" href="/veracruz/garage/">스쿠터 관리 · Maintenance Log</a>
+</header>
+
+<section class="hero">
+  <span class="hero-tag">Maintenance Log #002 · Pre-Tour Check</span>
+  <div class="hero-title">Honda Vision 125cc</div>
+  <div class="hero-main">엔진오일 교환 + <span>구동계 전체 점검</span></div>
+  <div class="hero-sub">2026.07.14 &nbsp;·&nbsp; Tân Phước &nbsp;·&nbsp; HCMC</div>
+</section>
+
+<div class="tour-banner">
+  <span class="tour-icon">🏍️</span>
+  <span class="tour-text">투어 출발 1주일 전 · Pre-Tour Inspection</span>
+  <span class="tour-route">호치민 → 판티엣 → 깜란 → 달랏 → 바오록 → 호치민</span>
+</div>
+
+<div class="stats-row">
+  <div class="stat-item">
+    <div class="stat-label">정비 시점 주행거리</div>
+    <div class="stat-value">29,911<span class="stat-unit">km</span></div>
+    <div class="stat-note">투어 후 30,000km+ 예상</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-label">차종</div>
+    <div class="stat-value" style="font-size:20px;padding-top:6px;">Honda Vision</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-label">총 수리비</div>
+    <div class="stat-value" style="color:var(--accent);">300,000<span class="stat-unit">동</span></div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-label">작업 항목</div>
+    <div class="stat-value">2<span class="stat-unit">개</span></div>
+  </div>
+</div>
+
+<main class="main">
+
+  <div class="section-divider">
+    <span class="divider-label">작업 내역</span>
+    <div class="divider-line"></div>
+    <span class="divider-num">WORK LOG</span>
+  </div>
+
+  <div class="top-grid">
+    <div class="odo-card">
+      <img loading="lazy" decoding="async" class="odo-img" src="/assets/veracruz/garage/002/00.jpg" alt="주행거리계 29,911km">
+      <div class="odo-body">
+        <div class="odo-km">29,911 km</div>
+        <div class="odo-label">정비 시점 주행거리</div>
+        <div class="odo-note">투어를 마치면 3만 킬로미터를<br>훌쩍 넘어 있겠구나.<br>출발 전 정비 — 완료.</div>
+      </div>
+    </div>
+    <div class="work-log">
+      <div class="log-row header">
+        <div class="log-header-cell">#</div>
+        <div class="log-header-cell">항목</div>
+        <div class="log-header-cell">내용</div>
+        <div class="log-header-cell">결과</div>
+      </div>
+      <div class="log-row">
+        <div class="log-num">01</div>
+        <div class="log-item-name"><div class="log-item-icon orange">🛢️</div>엔진오일 교환</div>
+        <div class="log-desc">기존 오일 완전 드레인 후 Shell Advance AX7 10W-40 (800ml) 신유 보충. 장거리 투어 전 필수 교환.</div>
+        <div class="log-status"><span class="badge replaced">교환완료</span></div>
+      </div>
+      <div class="log-row">
+        <div class="log-num">02</div>
+        <div class="log-item-name"><div class="log-item-icon green">⚙️</div>구동계 전체 점검</div>
+        <div class="log-desc">커버 탈거 → 벨트·풀리·클러치·롤러 상태 확인 → 컴프레셔 청소. 사장님 벨트 이상없음 확인. 고무 패킹 부품만 교체.</div>
+        <div class="log-status"><span class="badge partial">일부교체</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-divider">
+    <span class="divider-label">작업 과정</span>
+    <div class="divider-line"></div>
+    <span class="divider-num">PROCESS</span>
+  </div>
+
+  <div class="steps-grid-top">
+    <div class="step-card">
+      <div class="step-bar"></div>
+      <img loading="lazy" decoding="async" class="step-img" src="/assets/veracruz/garage/002/01.jpg" alt="오일 드레인">
+      <div class="step-body">
+        <div class="step-num">STEP 01 · 오일 드레인</div>
+        <div class="step-title">기존 오일 완전 제거</div>
+        <div class="step-desc">드레인 볼트를 풀고 녹슨 오일을 받침 통으로 완전히 배출. 오염도 확인 후 볼트 재결합.</div>
+      </div>
+    </div>
+    <div class="step-card">
+      <div class="step-bar"></div>
+      <img loading="lazy" decoding="async" class="step-img" src="/assets/veracruz/garage/002/02.jpg" alt="구동계 커버 오픈">
+      <div class="step-body">
+        <div class="step-num">STEP 02 · 커버 탈거</div>
+        <div class="step-title">구동계 커버 오픈</div>
+        <div class="step-desc">사이드 커버를 분리해 ESP 엔진 구동계 전체를 노출. 벨트·풀리·클러치 육안 점검 시작.</div>
+      </div>
+    </div>
+    <div class="step-card">
+      <div class="step-bar"></div>
+      <img loading="lazy" decoding="async" class="step-img" src="/assets/veracruz/garage/002/03.jpg" alt="부품 분해">
+      <div class="step-body">
+        <div class="step-num">STEP 03 · 부품 분해</div>
+        <div class="step-title">풀리·벨트·롤러 탈거</div>
+        <div class="step-desc">벨트, 드리븐 풀리, 무게추 롤러를 바닥에 꺼내 균열·마모 상태 꼼꼼히 점검.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="steps-grid-bot">
+    <div class="step-card">
+      <div class="step-bar g"></div>
+      <img loading="lazy" decoding="async" class="step-img" src="/assets/veracruz/garage/002/04.jpg" alt="청소 및 점검">
+      <div class="step-body">
+        <div class="step-num g">STEP 04 · 청소</div>
+        <div class="step-title">에어필터 + 내부 청소</div>
+        <div class="step-desc">컴프레셔로 구동계 내부 먼지 완전 제거. 에어필터 상태 동시 확인.</div>
+      </div>
+    </div>
+    <div class="step-card">
+      <div class="step-bar g"></div>
+      <img loading="lazy" decoding="async" class="step-img" src="/assets/veracruz/garage/002/05.jpg" alt="커버 재조립">
+      <div class="step-body">
+        <div class="step-num g">STEP 05 · 재조립</div>
+        <div class="step-title">고무 패킹 교체 후 조립</div>
+        <div class="step-desc">고무 패킹 신품 교체 후 드릴로 구동계 커버 재조립. 사장님 최종 확인 — 엄지 척! 👍</div>
+      </div>
+    </div>
+    <div class="step-card">
+      <div class="step-bar g"></div>
+      <img loading="lazy" decoding="async" class="step-img" src="/assets/veracruz/garage/002/06.jpg" alt="오일 주입">
+      <div class="step-body">
+        <div class="step-num g">STEP 06 · 오일 보충</div>
+        <div class="step-title">신유 주입 완료</div>
+        <div class="step-desc">Shell Advance AX7 10W-40 신유를 규정량(800ml)까지 천천히 주입. 레벨 재확인.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-divider">
+    <span class="divider-label">사용 오일</span>
+    <div class="divider-line"></div>
+    <span class="divider-num">ENGINE OIL</span>
+  </div>
+
+  <div class="oil-section">
+    <div class="oil-photo-card">
+      <img loading="lazy" decoding="async" class="oil-photo" src="/assets/veracruz/garage/002/07.jpg" alt="Shell Advance AX7">
+    </div>
+    <div class="oil-info">
+      <div class="oil-info-header">
+        <div class="oil-info-title">Engine Oil</div>
+        <div class="oil-info-name">SHELL ADVANCE AX7</div>
+      </div>
+      <div class="oil-specs">
+        <div class="oil-spec-item">
+          <div class="oil-spec-label">점도</div>
+          <div class="oil-spec-val">10W-40</div>
+          <div class="oil-spec-sub">전합성유 (Scooter 전용)</div>
+        </div>
+        <div class="oil-spec-item">
+          <div class="oil-spec-label">용량</div>
+          <div class="oil-spec-val">800 ml</div>
+          <div class="oil-spec-sub">Vision 125cc 규정량</div>
+        </div>
+        <div class="oil-spec-item">
+          <div class="oil-spec-label">기술</div>
+          <div class="oil-spec-val">Flexi Molecule</div>
+          <div class="oil-spec-sub">엔진 보호·청정력 강화</div>
+        </div>
+        <div class="oil-spec-item">
+          <div class="oil-spec-label">공급</div>
+          <div class="oil-spec-val">Tân Phước</div>
+          <div class="oil-spec-sub">Shell Advance 파트너샵</div>
+        </div>
+      </div>
+      <div class="oil-feel">
+        💡 교환 후 체감: 청소 + 신유 효과가 확실하다.<br>가속 시 확연히 가벼워진 느낌. 투어를 앞두고 이 정도면 충분하다.
+      </div>
+    </div>
+  </div>
+
+  <div class="section-divider">
+    <span class="divider-label">비용 & 메모</span>
+    <div class="divider-line"></div>
+    <span class="divider-num">COST &amp; MEMO</span>
+  </div>
+
+  <div class="cost-section">
+    <div class="cost-card">
+      <div class="cost-card-header">
+        <span class="cost-card-title">💰 수리비 내역</span>
+      </div>
+      <div class="cost-body">
+        <div class="cost-line">
+          <span class="cost-line-name">엔진오일 교환 (Shell AX7 10W-40)</span>
+          <span class="cost-line-val">포함</span>
+        </div>
+        <div class="cost-line">
+          <span class="cost-line-name">구동계 점검 + 청소</span>
+          <span class="cost-line-val">포함</span>
+        </div>
+        <div class="cost-line">
+          <span class="cost-line-name">고무 패킹 부품 교체</span>
+          <span class="cost-line-val">포함</span>
+        </div>
+        <div class="cost-total">
+          <span class="cost-total-label">TOTAL</span>
+          <span class="cost-total-val">300,000 동</span>
+        </div>
+      </div>
+    </div>
+    <div class="memo-card">
+      <div class="memo-title">📝 정비 메모</div>
+      <div class="memo-item">
+        <div class="memo-dot"></div>
+        <div>장거리 투어 전 오일 교환은 필수. 묵은 오일로 고온·고부하 주행은 엔진 부담이 크다.</div>
+      </div>
+      <div class="memo-item">
+        <div class="memo-dot"></div>
+        <div>구동계 벨트 이상 없음 확인. 30,000km 전후로 교환 주기 도래 여부를 다음 방문 때 재점검할 것.</div>
+      </div>
+      <div class="memo-item">
+        <div class="memo-dot"></div>
+        <div>투어 후 주행거리 30,000km+ 예상. 정기점검 시기를 미리 계획해두자.</div>
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<footer>
+  <div class="footer-logo">VERACRUZ</div>
+  <div class="footer-series">Maintenance Log #002 · 2026.07.14</div>
+  <div class="footer-ready">투어 출발 준비 완료 ✓</div>
+  <nav class="footer-nav">
+    <a href="/veracruz/garage/001-rear-brake/">#001 뒷 브레이크 패드 교환</a>
+    <a href="/veracruz/garage/002-engine-oil/" aria-current="page">#002 엔진오일 교환 + 구동계 점검</a>
+    <a href="/veracruz/garage/">스쿠터 관리 전체</a>
+    <a href="/">VERACRUZ 홈</a>
+  </nav>
+</footer>
+
+</body>
+</html>

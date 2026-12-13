@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VERACRUZ — Vietnam Rider's Cruise</title>
+<meta name="description" content="호치민을 베이스캠프 삼아 달린 길과, 그 길을 함께한 스쿠터의 정비 기록을 사진과 짧은 글로 남깁니다.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="VERACRUZ">
+<meta property="og:title" content="VERACRUZ — Vietnam Rider's Cruise">
+<meta property="og:description" content="호치민을 베이스캠프 삼아 달린 길과, 그 길을 함께한 스쿠터의 정비 기록을 사진과 짧은 글로 남깁니다.">
+<meta property="og:image" content="https://jshoony007.github.io/assets/veracruz/ep01/00.jpg">
+<meta property="og:url" content="https://jshoony007.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://jshoony007.github.io/">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Noto+Serif+KR:wght@400;700&family=Bebas+Neue&display=swap');
+
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{font-family:'Noto Sans KR',sans-serif;background:#080a08;color:#f0ece4;min-height:100vh;}
+  a{color:inherit;}
+  [hidden]{display:none !important;}
+
+  /* ── NAV ── */
+  .nav{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;
+    padding:16px 40px;background:rgba(8,10,8,0.88);backdrop-filter:blur(8px);border-bottom:1px solid #141814;}
+  .nav-logo{font-family:'Noto Serif KR',serif;font-size:17px;letter-spacing:5px;color:#c9c4b8;text-decoration:none;}
+  .nav-links a{font-size:12px;letter-spacing:2px;color:#8a867c;text-decoration:none;margin-left:24px;padding:6px 0;}
+  .nav-links a:hover{color:#f0ece4;}
+
+  /* ── HERO ── */
+  .hero{max-width:1000px;margin:0 auto;padding:110px 40px 64px;}
+  .eyebrow{font-size:12px;letter-spacing:5px;text-transform:uppercase;color:#8a867c;margin-bottom:22px;font-weight:500;}
+  .hero h1{font-family:'Noto Serif KR',serif;font-size:clamp(38px,7vw,78px);font-weight:700;line-height:1.12;margin-bottom:22px;}
+  .hero p{font-size:16px;line-height:1.9;color:#a39f94;max-width:560px;}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#161a16;border:1px solid #161a16;margin-top:56px;max-width:720px;}
+  .stat{background:#080a08;padding:22px 12px;text-align:center;}
+  .stat .val{font-family:'Noto Serif KR',serif;font-size:28px;font-weight:700;display:block;margin-bottom:6px;}
+  .stat .lbl{font-size:11px;letter-spacing:1px;color:#6f6b62;}
+
+  /* ── LIST ── */
+  .list{max-width:1000px;margin:0 auto;padding:0 40px 90px;}
+  .list-head{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;border-bottom:1px solid #161a16;padding-bottom:16px;margin-bottom:28px;}
+  .filters{display:flex;gap:8px;flex-wrap:wrap;}
+  .f{font:inherit;font-size:12px;letter-spacing:1px;color:#8a867c;background:transparent;border:1px solid #232823;padding:7px 14px;cursor:pointer;transition:color .2s,border-color .2s,background .2s;}
+  .f i{font-style:normal;color:#5d5a52;margin-left:6px;}
+  .f:hover{color:#f0ece4;border-color:#3a403a;}
+  .f.active{color:#080a08;background:#f0ece4;border-color:#f0ece4;}
+  .f.active i{color:#55524a;}
+  .list-head span{font-size:11px;color:#6f6b62;letter-spacing:1px;}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:20px;}
+  .card{display:flex;flex-direction:column;background:#0c0f0c;border:1px solid #171b17;border-top:2px solid var(--c);
+    text-decoration:none;transition:transform .35s,border-color .35s,box-shadow .35s;}
+  .card:hover{transform:translateY(-4px);border-color:var(--c);box-shadow:0 14px 34px rgba(0,0,0,.45);}
+  /* 사진은 자르지 않고 원본 비율 그대로 */
+  .card img{display:block;width:100%;height:auto;filter:brightness(.72);transition:filter .35s;}
+  .card:hover img{filter:brightness(.98);}
+  .card-body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:10px;flex:1;}
+  .badges{display:flex;gap:8px;align-items:center;flex-wrap:wrap;}
+  .badge{background:var(--bg);color:var(--c);font-size:10px;font-weight:700;letter-spacing:2.5px;padding:4px 10px;text-transform:uppercase;}
+  .cat{font-size:10px;letter-spacing:2px;color:#6f6b62;text-transform:uppercase;}
+  .card h3{font-family:'Noto Serif KR',serif;font-size:22px;line-height:1.35;font-weight:700;color:#f0ece4;}
+  .card .sub{font-size:13px;line-height:1.7;color:#8f8b80;}
+  .meta{margin-top:auto;padding-top:12px;border-top:1px solid #151915;display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12px;color:#7d796f;}
+  .meta b{color:var(--c);font-weight:500;}
+  .tags{display:flex;gap:6px;flex-wrap:wrap;}
+  .tag{font-size:11px;color:var(--c);border:1px solid var(--bg);padding:2px 9px;}
+
+  /* 스쿠터 관리 카드: 밝은 현장 리포트 톤으로 구분 */
+  .card.garage{background:#f4f1eb;border-color:#d8d4c8;}
+  .card.garage:hover{border-color:#e8620a;}
+  .card.garage .badge{background:#fff0e8;color:#e8620a;font-family:'DM Mono',monospace,sans-serif;}
+  .card.garage .cat{color:#9a9388;}
+  .card.garage .odo{font-family:'Bebas Neue',sans-serif;font-size:58px;letter-spacing:2px;line-height:1;color:#1a1814;}
+  .card.garage .odo small{font-family:'Noto Sans KR',sans-serif;font-size:12px;letter-spacing:2px;color:#9a9388;margin-left:6px;}
+  .card.garage h3{font-family:'Noto Sans KR',sans-serif;font-size:19px;color:#1a1814;}
+  .card.garage .sub{color:#6b6558;}
+  .card.garage .meta{border-top-color:#d8d4c8;color:#6b6558;}
+  .card.garage .meta b{color:#e8620a;}
+
+  /* ── FOOTER ── */
+  footer{text-align:center;padding:56px 40px;border-top:1px solid #141814;}
+  .footer-logo{font-family:'Noto Serif KR',serif;font-size:22px;color:#6f6b62;letter-spacing:5px;margin-bottom:6px;}
+  .footer-sub{font-size:11px;color:#4a4740;letter-spacing:3px;}
+
+  @media(max-width:640px){
+    .nav{padding:14px 20px;}
+    .nav-links a{margin-left:16px;}
+    .hero{padding:80px 20px 48px;}
+    .stats{grid-template-columns:1fr 1fr;}
+    .list{padding:0 20px 64px;}
+  }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <a class="nav-logo" href="/">VERACRUZ</a>
+  <div class="nav-links"><a href="#records">기록</a><a href="/veracruz/garage/">스쿠터 관리</a></div>
+</nav>
+
+<header class="hero">
+  <p class="eyebrow">Vietnam Rider's Cruise</p>
+  <h1>베트남을 달리는<br>40대의 기록</h1>
+  <p>호치민을 베이스캠프 삼아 달린 길과, 그 길을 함께한 스쿠터의 정비 기록을 사진과 짧은 글로 남깁니다.</p>
+  <div class="stats">
+    <div class="stat"><span class="val">3</span><span class="lbl">탐방 기록</span></div>
+    <div class="stat"><span class="val">2</span><span class="lbl">정비 기록</span></div>
+    <div class="stat"><span class="val">367km</span><span class="lbl">누적 거리</span></div>
+    <div class="stat"><span class="val">2026.04</span><span class="lbl">시작</span></div>
+  </div>
+</header>
+
+<main class="list" id="records">
+  <div class="list-head">
+    <div class="filters" role="group" aria-label="기록 종류">
+      <button class="f active" type="button" data-f="all">전체<i>5</i></button>
+      <button class="f" type="button" data-f="ride">라이딩<i>3</i></button>
+      <button class="f" type="button" data-f="garage">스쿠터 관리<i>2</i></button>
+    </div>
+    <span>최신순</span>
+  </div>
+
+  <div class="grid">
+
+    <a class="card garage" data-type="garage" href="/veracruz/garage/002-engine-oil/" style="--c:#e8620a;--bg:#fff0e8;">
+      <div class="card-body">
+        <div class="badges"><span class="badge">Maintenance #002</span><span class="cat">Pre-Tour</span></div>
+        <div class="odo">29,911<small>KM</small></div>
+        <h3>엔진오일 교환 +<br>구동계 전체 점검</h3>
+        <p class="sub">투어 출발 1주일 전 점검 — 출발 전 정비 완료.</p>
+        <div class="meta"><span>2026.07.14</span><span>Tân Phước</span><span><b>300,000동</b></span></div>
+      </div>
+    </a>
+
+    <a class="card" data-type="ride" href="/veracruz/03-golf/" style="--c:#7ec87e;--bg:#1a3a1a;">
+      <img src="/assets/veracruz/ep03/00.jpg" width="1200" height="541" alt="사이공강과 호치민 스카이라인이 보이는 드라이빙 레인지" loading="lazy" decoding="async">
+      <div class="card-body">
+        <div class="badges"><span class="badge">VERACRUZ #03</span><span class="cat">도심 · City</span></div>
+        <h3>재기의 날,<br>힘람에서</h3>
+        <p class="sub">사이공강 바람을 맞으며 — 어깨가 기억을 되찾는 날</p>
+        <div class="tags"><span class="tag">골프</span><span class="tag">5군 딤섬</span></div>
+        <div class="meta"><span>2026.06.07</span><span>호치민 2군·5군</span><span><b>약 27km</b></span></div>
+      </div>
+    </a>
+
+    <a class="card garage" data-type="garage" href="/veracruz/garage/001-rear-brake/" style="--c:#e8620a;--bg:#fff0e8;">
+      <div class="card-body">
+        <div class="badges"><span class="badge">Maintenance #001</span><span class="cat">Brake</span></div>
+        <div class="odo">29,300<small>KM</small></div>
+        <h3>뒷 브레이크<br>패드 교환</h3>
+        <p class="sub">뒷 브레이크 소음 → 패드 마모 확인 후 교환.</p>
+        <div class="meta"><span>2026.05.31</span><span>Tân Phước</span><span><b>150,000동</b></span></div>
+      </div>
+    </a>
+
+    <a class="card" data-type="ride" href="/veracruz/02-mytho/" style="--c:#7ecfea;--bg:#12475c;">
+      <img src="/assets/veracruz/ep02/00.jpg" width="1200" height="541" alt="미토 라이딩 대표 사진" loading="lazy" decoding="async">
+      <div class="card-body">
+        <div class="badges"><span class="badge">VERACRUZ #02</span><span class="cat">메콩델타</span></div>
+        <h3>미토<br>라이딩</h3>
+        <p class="sub">락미에우 대교 위, 장엄한 메콩을 가르며</p>
+        <div class="tags"><span class="tag">빈짱사</span><span class="tag">후티우</span><span class="tag">메콩</span></div>
+        <div class="meta"><span>2026.05.24</span><span>미토, 띠엔장성</span><span>편도 <b>70km</b></span></div>
+      </div>
+    </a>
+
+    <a class="card" data-type="ride" href="/veracruz/01-caibe/" style="--c:#c8a96e;--bg:#4a3d22;">
+      <img src="/assets/veracruz/ep01/00.jpg" width="1200" height="540" alt="메콩강과 강변 풍경" loading="lazy" decoding="async">
+      <div class="card-body">
+        <div class="badges"><span class="badge">VERACRUZ #01</span><span class="cat">메콩델타</span></div>
+        <h3>까이베<br>수상시장</h3>
+        <p class="sub">Cái Bè Floating Market — 메콩강의 기억</p>
+        <div class="tags"><span class="tag">수상시장</span><span class="tag">메콩</span></div>
+        <div class="meta"><span>2026.04.24</span><span>띠엔장성</span><span>편도 <b>100km+</b></span></div>
+      </div>
+    </a>
+
+  </div>
+</main>
+
+<footer>
+  <div class="footer-logo">VERACRUZ</div>
+  <div class="footer-sub">Vietnam Rider's Cruise · 2026</div>
+</footer>
+
+<script>
+(function () {
+  var btns = document.querySelectorAll('.f');
+  var cards = document.querySelectorAll('.grid .card');
+  function apply(f) {
+    btns.forEach(function (b) { b.classList.toggle('active', b.dataset.f === f); });
+    cards.forEach(function (c) { c.hidden = !(f === 'all' || c.dataset.type === f); });
+    try { history.replaceState(null, '', f === 'all' ? location.pathname : '#' + f); } catch (e) {}
+  }
+  btns.forEach(function (b) { b.addEventListener('click', function () { apply(b.dataset.f); }); });
+  var h = location.hash.replace('#', '');
+  if (h === 'ride' || h === 'garage') apply(h);
+})();
+</script>
+
+</body>
+</html>

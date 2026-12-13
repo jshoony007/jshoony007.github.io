@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>스쿠터 관리 — Maintenance Log | VERACRUZ</title>
+<meta name="description" content="Honda Vision 125cc 정비 기록 모음 — 주행거리 순 타임라인, 비용, 다음 점검 메모">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="VERACRUZ">
+<meta property="og:title" content="스쿠터 관리 — Maintenance Log | VERACRUZ">
+<meta property="og:description" content="Honda Vision 125cc 정비 기록 모음 — 주행거리 순 타임라인, 비용, 다음 점검 메모">
+<meta property="og:image" content="https://jshoony007.github.io/assets/veracruz/garage/002/00.jpg">
+<meta property="og:url" content="https://jshoony007.github.io/veracruz/garage/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://jshoony007.github.io/veracruz/garage/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=DM+Mono:wght@400;500&family=Bebas+Neue&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg:#f4f1eb; --bg2:#eceae3; --surface:#ffffff; --border:#d8d4c8;
+  --text:#1a1814; --text2:#6b6558; --text3:#9a9388;
+  --accent:#e8620a; --accent2:#f5a623; --accent-light:#fff3e8;
+  --green:#2d7a4f; --green-light:#e8f5ee;
+  --mono:'DM Mono',monospace; --sans:'Noto Sans KR',sans-serif; --display:'Bebas Neue',sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:var(--sans);background:var(--bg);color:var(--text);}
+a{color:inherit;}
+
+.site-header{background:var(--text);padding:12px 40px;display:flex;align-items:center;gap:16px;}
+.site-logo{font-family:var(--display);font-size:22px;letter-spacing:4px;color:#fff;text-decoration:none;}
+.site-divider{width:1px;height:18px;background:#444;}
+.site-section{font-family:var(--mono);font-size:11px;letter-spacing:2px;color:var(--accent2);text-transform:uppercase;text-decoration:none;}
+
+.hero{background:var(--accent);padding:48px 40px 40px;position:relative;overflow:hidden;}
+.hero::before{content:'GARAGE';position:absolute;right:-20px;top:-10px;font-family:var(--display);font-size:120px;color:rgba(255,255,255,0.07);letter-spacing:8px;pointer-events:none;white-space:nowrap;}
+.hero-tag{display:inline-block;background:rgba(255,255,255,0.2);color:#fff;font-family:var(--mono);font-size:10px;letter-spacing:3px;padding:4px 12px;border-radius:2px;margin-bottom:16px;text-transform:uppercase;}
+.hero-title{font-size:13px;color:rgba(255,255,255,0.75);letter-spacing:1px;margin-bottom:4px;}
+.hero-main{font-family:var(--display);font-size:52px;letter-spacing:2px;color:#fff;line-height:1;margin-bottom:6px;}
+.hero-sub{font-size:11px;color:rgba(255,255,255,0.6);letter-spacing:2px;font-family:var(--mono);}
+
+.stats-row{background:var(--text);display:flex;padding:0 40px;}
+.stat-item{padding:20px 32px 20px 0;border-right:1px solid #333;margin-right:32px;flex-shrink:0;}
+.stat-item:last-child{border-right:none;}
+.stat-label{font-family:var(--mono);font-size:9px;letter-spacing:2px;color:var(--text3);text-transform:uppercase;margin-bottom:4px;}
+.stat-value{font-family:var(--display);font-size:28px;letter-spacing:2px;color:var(--accent2);}
+.stat-unit{font-size:11px;color:#8a8478;font-family:var(--mono);margin-left:4px;}
+
+.main{max-width:1000px;margin:0 auto;padding:44px 40px 56px;}
+.section-divider{display:flex;align-items:center;gap:16px;margin-bottom:28px;}
+.divider-label{font-family:var(--display);font-size:18px;letter-spacing:3px;white-space:nowrap;}
+.divider-line{flex:1;height:1px;background:var(--border);}
+.divider-num{font-family:var(--mono);font-size:10px;color:var(--text3);letter-spacing:2px;}
+
+/* ── TIMELINE (주행거리 순) ── */
+.timeline{display:flex;flex-direction:column;}
+.entry{display:grid;grid-template-columns:150px 1fr;gap:28px;text-decoration:none;}
+.odo{text-align:right;padding-top:18px;}
+.odo b{display:block;font-family:var(--display);font-size:44px;letter-spacing:2px;line-height:1;color:var(--text);font-weight:400;}
+.odo span{font-family:var(--mono);font-size:10px;letter-spacing:2px;color:var(--text3);}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:6px;overflow:hidden;border-top:3px solid var(--accent);transition:transform .3s,box-shadow .3s;}
+.entry:hover .card{transform:translateY(-3px);box-shadow:0 10px 26px rgba(26,24,20,.12);}
+/* 사진은 자르지 않고 원본 비율 그대로 */
+.card img{display:block;width:100%;height:auto;}
+.card-body{padding:18px 22px 20px;}
+.card-tag{font-family:var(--mono);font-size:10px;letter-spacing:2px;color:var(--accent);text-transform:uppercase;margin-bottom:6px;}
+.card h3{font-size:20px;font-weight:700;line-height:1.4;margin-bottom:8px;}
+.card p{font-size:13px;line-height:1.7;color:var(--text2);margin-bottom:12px;}
+.chips{display:flex;flex-wrap:wrap;gap:8px;}
+.chip{background:var(--bg2);border:1px solid var(--border);color:var(--text2);font-family:var(--mono);font-size:10px;letter-spacing:1px;padding:4px 10px;border-radius:2px;}
+.chip.hot{background:var(--accent-light);border-color:#f5c4a0;color:var(--accent);}
+.gap{display:grid;grid-template-columns:150px 1fr;gap:28px;padding:14px 0;}
+.gap div{grid-column:2;display:flex;align-items:center;gap:12px;font-family:var(--mono);font-size:11px;letter-spacing:1px;color:var(--text3);}
+.gap div::before{content:'';width:1px;height:28px;background:var(--border);margin-left:20px;}
+.gap b{color:var(--accent);font-weight:500;}
+.entry.next{cursor:default;}
+.entry.next .card{border-style:dashed;border-top-style:dashed;border-top-color:var(--accent2);background:transparent;}
+.entry.next:hover .card{transform:none;box-shadow:none;}
+.entry.next .odo b{color:var(--text3);}
+
+footer{background:var(--text);padding:28px 40px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;row-gap:14px;}
+.footer-logo{font-family:var(--display);font-size:18px;letter-spacing:4px;color:#fff;text-decoration:none;}
+.footer-series{font-family:var(--mono);font-size:10px;letter-spacing:2px;color:#555;}
+.footer-nav{flex:0 0 100%;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 28px;border-top:1px solid #333;margin-top:6px;padding-top:16px;}
+.footer-nav a{font-family:var(--mono);font-size:11px;letter-spacing:1px;color:#8a8478;text-decoration:none;padding:4px 0;}
+.footer-nav a:hover{color:var(--accent2);}
+
+@media(max-width:700px){
+  .site-header{padding:12px 20px;flex-wrap:wrap;gap:8px 16px;}
+  .hero{padding:36px 20px 30px;}
+  .hero-main{font-size:38px;}
+  .stats-row{flex-wrap:wrap;padding:0 20px;}
+  .stat-item{padding:14px 20px 14px 0;margin-right:20px;border-right:none;}
+  .main{padding:30px 20px 40px;}
+  .entry,.gap{grid-template-columns:1fr;gap:6px;}
+  .odo{text-align:left;padding-top:0;display:flex;align-items:baseline;gap:8px;}
+  .odo b{font-size:34px;}
+  .gap div{grid-column:1;}
+  .gap div::before{margin-left:6px;}
+  footer{flex-direction:column;padding:24px 20px;text-align:center;}
+}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <a class="site-logo" href="/">VERACRUZ</a>
+  <div class="site-divider"></div>
+  <a class="site-section" href="/veracruz/garage/">스쿠터 관리 · Maintenance Log</a>
+</header>
+
+<section class="hero">
+  <span class="hero-tag">Scooter Maintenance</span>
+  <div class="hero-title">Honda Vision 125cc</div>
+  <div class="hero-main">스쿠터 관리</div>
+  <div class="hero-sub">정비 기록 · 주행거리 순 &nbsp;·&nbsp; Tân Phước &nbsp;·&nbsp; HCMC</div>
+</section>
+
+<div class="stats-row">
+  <div class="stat-item">
+    <div class="stat-label">정비 기록</div>
+    <div class="stat-value">2<span class="stat-unit">건</span></div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-label">총 수리비</div>
+    <div class="stat-value" style="color:var(--accent);">450,000<span class="stat-unit">동</span></div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-label">마지막 기록 주행거리</div>
+    <div class="stat-value">29,911<span class="stat-unit">km</span></div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-label">단골 정비소</div>
+    <div class="stat-value" style="font-size:20px;padding-top:6px;">Tân Phước</div>
+  </div>
+</div>
+
+<main class="main">
+
+  <div class="section-divider">
+    <span class="divider-label">정비 타임라인</span>
+    <div class="divider-line"></div>
+    <span class="divider-num">BY ODOMETER</span>
+  </div>
+
+  <div class="timeline">
+
+    <a class="entry" href="/veracruz/garage/001-rear-brake/">
+      <div class="odo"><b>29,300</b><span>KM</span></div>
+      <div class="card">
+        <img src="/assets/veracruz/garage/001/00.jpg" width="1600" height="720" alt="Tân Phước 정비소 전경" loading="lazy" decoding="async">
+        <div class="card-body">
+          <div class="card-tag">#001 · 2026.05.31</div>
+          <h3>뒷 브레이크 패드 교환</h3>
+          <p>며칠 전부터 뒷 브레이크를 잡을 때 끼익 소리가 나서 점검, 패드 마모를 확인하고 교환했어요. 뒷 타이어는 이상 없음, 엔진 오일은 점검만 했어요.</p>
+          <div class="chips"><span class="chip hot">150,000 동</span><span class="chip">작업 3개</span><span class="chip">Tân Phước</span></div>
+        </div>
+      </div>
+    </a>
+
+    <div class="gap"><div><b>+611 km</b> · 44일 뒤</div></div>
+
+    <a class="entry" href="/veracruz/garage/002-engine-oil/">
+      <div class="odo"><b>29,911</b><span>KM</span></div>
+      <div class="card">
+        <img src="/assets/veracruz/garage/002/00.jpg" width="1600" height="720" alt="주행거리계 29,911km" loading="lazy" decoding="async">
+        <div class="card-body">
+          <div class="card-tag">#002 · 2026.07.14 · Pre-Tour</div>
+          <h3>엔진오일 교환 + 구동계 전체 점검</h3>
+          <p>투어 출발 1주일 전 점검. Shell Advance AX7 10W-40으로 엔진오일을 교환하고, 구동계를 열어 벨트·풀리·롤러를 확인한 뒤 고무 패킹만 교체했어요.</p>
+          <div class="chips"><span class="chip hot">300,000 동</span><span class="chip">작업 2개</span><span class="chip">Tân Phước</span></div>
+        </div>
+      </div>
+    </a>
+
+    <div class="gap"><div>다음 정비까지</div></div>
+
+    <div class="entry next">
+      <div class="odo"><b>30,000+</b><span>KM</span></div>
+      <div class="card">
+        <div class="card-body">
+          <div class="card-tag">NEXT · 점검 메모</div>
+          <h3>구동계 벨트 교환 주기 재점검</h3>
+          <p>#002 정비 메모 기준: 30,000km 전후로 교환 주기가 도래했는지 다음 방문 때 다시 확인하기. 투어 후 정기점검 시기를 미리 계획해 두기.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<footer>
+  <a class="footer-logo" href="/">VERACRUZ</a>
+  <div class="footer-series">Scooter Maintenance · Honda Vision 125cc</div>
+  <nav class="footer-nav">
+    <a href="/veracruz/garage/001-rear-brake/">#001 뒷 브레이크 패드 교환</a>
+    <a href="/veracruz/garage/002-engine-oil/">#002 엔진오일 교환 + 구동계 점검</a>
+    <a href="/">VERACRUZ 홈</a>
+  </nav>
+</footer>
+
+</body>
+</html>

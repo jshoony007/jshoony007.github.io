@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>스쿠터 관리 — 뒷 브레이크 패드 교환 | VERACRUZ</title>
+<meta name="description" content="뒷 브레이크 패드 교환 · 29,300km · 150,000동">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="VERACRUZ">
+<meta property="og:title" content="스쿠터 관리 — 뒷 브레이크 패드 교환 | VERACRUZ">
+<meta property="og:description" content="뒷 브레이크 패드 교환 · 29,300km · 150,000동">
+<meta property="og:image" content="https://jshoony007.github.io/assets/veracruz/garage/001/00.jpg">
+<meta property="og:url" content="https://jshoony007.github.io/veracruz/garage/001-rear-brake/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://jshoony007.github.io/veracruz/garage/001-rear-brake/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=DM+Mono:wght@400;500&family=Bebas+Neue&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #f4f1eb;
+  --bg2: #eceae3;
+  --surface: #ffffff;
+  --border: #d8d4c8;
+  --text: #1a1814;
+  --text2: #6b6558;
+  --text3: #9a9388;
+  --accent: #e8620a;
+  --accent2: #f5a623;
+  --accent-light: #fff3e8;
+  --green: #2d7a4f;
+  --green-light: #e8f5ee;
+  --mono: 'DM Mono', monospace;
+  --sans: 'Noto Sans KR', sans-serif;
+  --display: 'Bebas Neue', sans-serif;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: var(--sans);
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+}
+
+/* ── TOP HEADER ── */
+.site-header {
+  background: var(--text);
+  padding: 12px 40px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.site-logo {
+  font-family: var(--display);
+  font-size: 22px;
+  letter-spacing: 4px;
+  color: #fff;
+}
+.site-divider {
+  width: 1px;
+  height: 18px;
+  background: #444;
+}
+.site-section {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: var(--accent2);
+  text-transform: uppercase;
+}
+
+/* ── HERO STRIP ── */
+.hero {
+  background: var(--accent);
+  padding: 48px 40px 40px;
+  position: relative;
+  overflow: hidden;
+}
+.hero::before {
+  content: 'MAINTENANCE';
+  position: absolute;
+  right: -20px;
+  top: -10px;
+  font-family: var(--display);
+  font-size: 120px;
+  color: rgba(255,255,255,0.07);
+  letter-spacing: 8px;
+  pointer-events: none;
+  white-space: nowrap;
+}
+.hero-tag {
+  display: inline-block;
+  background: rgba(255,255,255,0.2);
+  color: #fff;
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 3px;
+  padding: 4px 12px;
+  border-radius: 2px;
+  margin-bottom: 16px;
+  text-transform: uppercase;
+}
+.hero-title {
+  font-size: 13px;
+  color: rgba(255,255,255,0.7);
+  letter-spacing: 1px;
+  margin-bottom: 4px;
+}
+.hero-main {
+  font-family: var(--display);
+  font-size: 52px;
+  letter-spacing: 2px;
+  color: #fff;
+  line-height: 1;
+  margin-bottom: 6px;
+}
+.hero-sub {
+  font-size: 11px;
+  color: rgba(255,255,255,0.5);
+  letter-spacing: 2px;
+  font-family: var(--mono);
+}
+
+/* ── STATS ROW ── */
+.stats-row {
+  background: var(--text);
+  display: flex;
+  padding: 0 40px;
+}
+.stat-item {
+  padding: 20px 32px 20px 0;
+  border-right: 1px solid #333;
+  margin-right: 32px;
+  flex-shrink: 0;
+}
+.stat-item:last-child {
+  border-right: none;
+}
+.stat-label {
+  font-family: var(--mono);
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: var(--text3);
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+.stat-value {
+  font-family: var(--display);
+  font-size: 28px;
+  letter-spacing: 2px;
+  color: var(--accent2);
+}
+.stat-unit {
+  font-size: 11px;
+  color: #666;
+  font-family: var(--mono);
+  margin-left: 4px;
+}
+
+/* ── MAIN LAYOUT ── */
+.main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px;
+}
+
+/* ── SHOP SECTION ── */
+.shop-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-bottom: 40px;
+}
+.shop-photo {
+  border-radius: 4px;
+  overflow: hidden;
+  position: relative;
+}
+.shop-photo img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  display: block;
+}
+.shop-photo-label {
+  position: absolute;
+  bottom: 12px;
+  left: 12px;
+  background: rgba(26,24,20,0.85);
+  color: var(--accent2);
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 2px;
+  padding: 4px 10px;
+  border-radius: 2px;
+}
+.shop-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 16px;
+}
+.section-label {
+  font-family: var(--mono);
+  font-size: 9px;
+  letter-spacing: 3px;
+  color: var(--accent);
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+.shop-name {
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 4px;
+}
+.shop-desc {
+  font-size: 13px;
+  color: var(--text2);
+  line-height: 1.7;
+  border-left: 3px solid var(--accent2);
+  padding-left: 14px;
+}
+.tag-row {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.tag {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  color: var(--text2);
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 1px;
+  padding: 4px 10px;
+  border-radius: 2px;
+}
+
+/* ── DIVIDER ── */
+.section-divider {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+.divider-label {
+  font-family: var(--display);
+  font-size: 18px;
+  letter-spacing: 3px;
+  color: var(--text);
+  white-space: nowrap;
+}
+.divider-line {
+  flex: 1;
+  height: 1px;
+  background: var(--border);
+}
+.divider-num {
+  font-family: var(--mono);
+  font-size: 10px;
+  color: var(--text3);
+  letter-spacing: 2px;
+}
+
+/* ── WORK LOG ── */
+.work-log {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin-bottom: 40px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  overflow: hidden;
+  background: var(--surface);
+}
+.log-row {
+  display: grid;
+  grid-template-columns: 48px 1fr 3fr 160px;
+  align-items: stretch;
+  border-bottom: 1px solid var(--border);
+}
+.log-row:last-child {
+  border-bottom: none;
+}
+.log-row.header {
+  background: var(--text);
+}
+.log-header-cell {
+  font-family: var(--mono);
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: var(--text3);
+  text-transform: uppercase;
+  padding: 10px 16px;
+}
+.log-num {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--text3);
+  background: var(--bg);
+  border-right: 1px solid var(--border);
+  padding: 16px 0;
+}
+.log-item-name {
+  display: flex;
+  align-items: center;
+  padding: 16px;
+  font-size: 14px;
+  font-weight: 500;
+  border-right: 1px solid var(--border);
+  gap: 10px;
+}
+.log-item-icon {
+  width: 28px;
+  height: 28px;
+  background: var(--accent-light);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  flex-shrink: 0;
+}
+.log-item-icon.green {
+  background: var(--green-light);
+}
+.log-desc {
+  display: flex;
+  align-items: center;
+  padding: 16px;
+  font-size: 13px;
+  color: var(--text2);
+  line-height: 1.6;
+  border-right: 1px solid var(--border);
+}
+.log-status {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  gap: 8px;
+}
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 1px;
+  padding: 4px 10px;
+  border-radius: 2px;
+  font-weight: 500;
+}
+.badge.replaced {
+  background: #fff0e8;
+  color: var(--accent);
+  border: 1px solid #f5c4a0;
+}
+.badge.ok {
+  background: var(--green-light);
+  color: var(--green);
+  border: 1px solid #a8d5bb;
+}
+.badge.checked {
+  background: #eef4ff;
+  color: #3b6fd4;
+  border: 1px solid #b3ccf5;
+}
+
+/* ── PROCESS STEPS ── */
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 40px;
+}
+.step-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  overflow: hidden;
+  position: relative;
+}
+.step-img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  display: block;
+}
+.step-body {
+  padding: 14px;
+}
+.step-num {
+  font-family: var(--mono);
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: var(--accent);
+  margin-bottom: 4px;
+  text-transform: uppercase;
+}
+.step-title {
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 4px;
+  color: var(--text);
+}
+.step-desc {
+  font-size: 12px;
+  color: var(--text2);
+  line-height: 1.6;
+}
+.step-accent-bar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--accent);
+}
+
+/* ── COST BOX ── */
+.cost-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-bottom: 40px;
+}
+.cost-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  overflow: hidden;
+}
+.cost-card-header {
+  background: var(--text);
+  padding: 14px 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.cost-card-title {
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: var(--accent2);
+  text-transform: uppercase;
+}
+.cost-body {
+  padding: 20px;
+}
+.cost-line {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--bg2);
+  font-size: 13px;
+}
+.cost-line:last-child { border-bottom: none; }
+.cost-line-name { color: var(--text2); }
+.cost-line-val {
+  font-family: var(--mono);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text);
+}
+.cost-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 0 0;
+  border-top: 2px solid var(--accent);
+  margin-top: 4px;
+}
+.cost-total-label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: var(--text);
+}
+.cost-total-val {
+  font-family: var(--display);
+  font-size: 28px;
+  letter-spacing: 1px;
+  color: var(--accent);
+}
+
+.memo-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.memo-title {
+  font-family: var(--mono);
+  font-size: 9px;
+  letter-spacing: 3px;
+  color: var(--accent);
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+.memo-item {
+  display: flex;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--bg2);
+  font-size: 13px;
+  color: var(--text2);
+  line-height: 1.6;
+}
+.memo-item:last-child { border-bottom: none; }
+.memo-dot {
+  width: 6px;
+  height: 6px;
+  background: var(--accent2);
+  border-radius: 50%;
+  flex-shrink: 0;
+  margin-top: 7px;
+}
+
+/* ── FOOTER ── */
+footer {
+  background: var(--text);
+  padding: 28px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.footer-logo {
+  font-family: var(--display);
+  font-size: 18px;
+  letter-spacing: 4px;
+  color: #fff;
+}
+.footer-series {
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #555;
+}
+.footer-next {
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 1px;
+  color: var(--accent2);
+}
+
+  /* blog: footer nav */
+  footer{flex-wrap:wrap;row-gap:14px;}
+  .footer-nav{flex:0 0 100%;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 28px;border-top:1px solid #333;margin-top:6px;padding-top:16px;}
+  .footer-nav a{font-family:var(--mono);font-size:11px;letter-spacing:1px;color:#8a8478;text-decoration:none;padding:4px 0;}
+  .footer-nav a:hover,.footer-nav a[aria-current]{color:var(--accent2);}
+  .site-header a{text-decoration:none;}
+
+  /* blog: 모바일 (원본에는 반응형 CSS가 없었음) */
+  @media(max-width:860px){
+    .steps-grid,.steps-grid-top,.steps-grid-bot{grid-template-columns:repeat(auto-fit,minmax(240px,1fr));}
+  }
+  @media(max-width:700px){
+    .site-header{padding:12px 20px;flex-wrap:wrap;gap:8px 16px;}
+    .hero{padding:36px 20px 30px;}
+    .hero-main{font-size:36px;}
+    .stats-row{flex-wrap:wrap;padding:0 20px;}
+    .stat-item{padding:14px 20px 14px 0;margin-right:20px;border-right:none;}
+    .main{padding:28px 20px;}
+    .shop-section,.top-grid,.cost-section,.oil-section{grid-template-columns:1fr;}
+    .shop-photo img{height:220px;}
+    .oil-photo{min-height:0;height:340px;}
+    .tour-banner{flex-wrap:wrap;padding:14px 20px;}
+    .tour-route{margin-left:0;width:100%;}
+    .log-row{grid-template-columns:40px 1fr auto;}
+    .log-row.header{display:none;}
+    .log-num{grid-column:1;grid-row:1;}
+    .log-item-name{grid-column:2;grid-row:1;border-right:none;}
+    .log-status{grid-column:3;grid-row:1;}
+    .log-desc{grid-column:1 / -1;grid-row:2;border-right:none;border-top:1px solid var(--border);}
+    footer{flex-direction:column;padding:24px 20px;text-align:center;}
+  }
+</style>
+</head>
+<body>
+
+<!-- SITE HEADER -->
+<header class="site-header">
+  <a class="site-logo" href="/">VERACRUZ</a>
+  <div class="site-divider"></div>
+  <a class="site-section" href="/veracruz/garage/">스쿠터 관리 · Maintenance Log</a>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <span class="hero-tag">Maintenance Log #001</span>
+  <div class="hero-title">Honda Vision 125cc</div>
+  <div class="hero-main">뒷 브레이크 패드 교환</div>
+  <div class="hero-sub">2026.05.31 &nbsp;·&nbsp; Tân Phước &nbsp;·&nbsp; HCMC</div>
+</section>
+
+<!-- STATS ROW -->
+<div class="stats-row">
+  <div class="stat-item">
+    <div class="stat-label">현재 주행거리</div>
+    <div class="stat-value">29,300<span class="stat-unit">km</span></div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-label">차종</div>
+    <div class="stat-value" style="font-size:20px;padding-top:6px;">Honda Vision</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-label">총 수리비</div>
+    <div class="stat-value" style="color:var(--accent);">150,000<span class="stat-unit">동</span></div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-label">작업 항목</div>
+    <div class="stat-value">3<span class="stat-unit">개</span></div>
+  </div>
+</div>
+
+<!-- MAIN -->
+<main class="main">
+
+  <!-- SHOP -->
+  <div class="section-divider">
+    <span class="divider-label">정비소</span>
+    <div class="divider-line"></div>
+    <span class="divider-num">WORKSHOP</span>
+  </div>
+
+  <div class="shop-section">
+    <div class="shop-photo">
+      <img loading="lazy" decoding="async" src="/assets/veracruz/garage/001/00.jpg" alt="Tân Phước 정비소">
+      <span class="shop-photo-label">📍 HCMC · 단골 정비소</span>
+    </div>
+    <div class="shop-info">
+      <div>
+        <div class="section-label">Workshop</div>
+        <div class="shop-name">Tân Phước</div>
+        <div class="shop-desc">Shell Advance MotoCare 파트너샵.<br>
+          오토바이 전문 정비소로 Tay Ga·Honda 전문.<br>
+          실력 좋고 가격도 합리적인 믿을 수 있는 단골 가게.
+        </div>
+      </div>
+      <div class="tag-row">
+        <span class="tag">Shell Advance 파트너</span>
+        <span class="tag">Honda 전문</span>
+        <span class="tag">Tay Ga 전문</span>
+        <span class="tag">단골</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- WORK LOG TABLE -->
+  <div class="section-divider">
+    <span class="divider-label">작업 내역</span>
+    <div class="divider-line"></div>
+    <span class="divider-num">WORK LOG</span>
+  </div>
+
+  <div class="work-log">
+    <div class="log-row header">
+      <div class="log-header-cell">#</div>
+      <div class="log-header-cell">항목</div>
+      <div class="log-header-cell">내용</div>
+      <div class="log-header-cell">결과</div>
+    </div>
+    <div class="log-row">
+      <div class="log-num">01</div>
+      <div class="log-item-name">
+        <div class="log-item-icon">🔧</div>
+        뒷 브레이크 패드
+      </div>
+      <div class="log-desc">며칠 전부터 뒷 브레이크(왼쪽 레버) 조작 시 끼익끼익 소음 발생. 점검 결과 패드 마모 확인 → 교환 결정.</div>
+      <div class="log-status"><span class="badge replaced">교환완료</span></div>
+    </div>
+    <div class="log-row">
+      <div class="log-num">02</div>
+      <div class="log-item-name">
+        <div class="log-item-icon green">🛞</div>
+        뒷 타이어 상태
+      </div>
+      <div class="log-desc">뒷바퀴 탈거 작업 중 추가 점검 요청. 트레드 및 사이드월 육안 확인. 이상 없음.</div>
+      <div class="log-status"><span class="badge ok">이상없음</span></div>
+    </div>
+    <div class="log-row">
+      <div class="log-num">03</div>
+      <div class="log-item-name">
+        <div class="log-item-icon">🛢️</div>
+        엔진 오일
+      </div>
+      <div class="log-desc">오일 레벨 및 오염도 점검. 교환 시기 확인.</div>
+      <div class="log-status"><span class="badge checked">점검완료</span></div>
+    </div>
+  </div>
+
+  <!-- PROCESS STEPS -->
+  <div class="section-divider">
+    <span class="divider-label">작업 과정</span>
+    <div class="divider-line"></div>
+    <span class="divider-num">PROCESS</span>
+  </div>
+
+  <div class="steps-grid">
+    <div class="step-card">
+      <div class="step-accent-bar"></div>
+      <img loading="lazy" decoding="async" class="step-img" src="/assets/veracruz/garage/001/01.jpg" alt="탈거">
+      <div class="step-body">
+        <div class="step-num">STEP 01 · 탈거</div>
+        <div class="step-title">뒷바퀴 분리</div>
+        <div class="step-desc">브레이크 점검을 위해 뒷바퀴 전체 탈거 시작.</div>
+      </div>
+    </div>
+    <div class="step-card">
+      <div class="step-accent-bar"></div>
+      <img loading="lazy" decoding="async" class="step-img" src="/assets/veracruz/garage/001/02.jpg" alt="점검">
+      <div class="step-body">
+        <div class="step-num">STEP 02 · 점검</div>
+        <div class="step-title">브레이크 드럼 확인</div>
+        <div class="step-desc">드럼 내부 패드 마모 상태 직접 확인.</div>
+      </div>
+    </div>
+    <div class="step-card">
+      <div class="step-accent-bar"></div>
+      <img loading="lazy" decoding="async" class="step-img" src="/assets/veracruz/garage/001/03.jpg" alt="패드 교환">
+      <div class="step-body">
+        <div class="step-num">STEP 03 · 교환</div>
+        <div class="step-title">브레이크 패드 교환</div>
+        <div class="step-desc">마모된 패드 제거 후 신품 패드 장착.</div>
+      </div>
+    </div>
+    <div class="step-card">
+      <div class="step-accent-bar"></div>
+      <img loading="lazy" decoding="async" class="step-img" src="/assets/veracruz/garage/001/04.jpg" alt="조립">
+      <div class="step-body">
+        <div class="step-num">STEP 04 · 조립</div>
+        <div class="step-title">타이어 점검 후 재조립</div>
+        <div class="step-desc">타이어 상태 확인 후 바퀴 재장착 및 마무리.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- COST & MEMO -->
+  <div class="section-divider">
+    <span class="divider-label">비용 & 메모</span>
+    <div class="divider-line"></div>
+    <span class="divider-num">COST &amp; MEMO</span>
+  </div>
+
+  <div class="cost-section">
+    <div class="cost-card">
+      <div class="cost-card-header">
+        <span class="cost-card-title">💰 수리비 내역</span>
+      </div>
+      <div class="cost-body">
+        <div class="cost-line">
+          <span class="cost-line-name">뒷 브레이크 패드 교환</span>
+          <span class="cost-line-val">포함</span>
+        </div>
+        <div class="cost-line">
+          <span class="cost-line-name">뒷 타이어 점검</span>
+          <span class="cost-line-val">무상</span>
+        </div>
+        <div class="cost-line">
+          <span class="cost-line-name">엔진 오일 점검</span>
+          <span class="cost-line-val">무상</span>
+        </div>
+        <div class="cost-total">
+          <span class="cost-total-label">TOTAL</span>
+          <span class="cost-total-val">150,000 동</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="memo-card">
+      <div class="memo-title">📝 정비 메모</div>
+      <div class="memo-item">
+        <div class="memo-dot"></div>
+        <div>소음이 시작되면 즉시 점검 — 드럼 브레이크 특성상 패드 마모 시 금속 접촉 소음 발생.</div>
+      </div>
+      <div class="memo-item">
+        <div class="memo-dot"></div>
+        <div>뒷바퀴 탈거 시 타이어 상태를 함께 확인하는 것이 효율적. 추가 비용 없이 점검 가능.</div>
+      </div>
+      <div class="memo-item">
+        <div class="memo-dot"></div>
+        <div>단골 정비소의 장점: 합리적인 가격 + 믿을 수 있는 실력. 150,000동으로 3개 항목 처리.</div>
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<footer>
+  <div class="footer-logo">VERACRUZ</div>
+  <div class="footer-series">Maintenance Log #001 · 2026.05.31</div>
+  <div class="footer-next">Honda Vision 125cc · 29,300km</div>
+  <nav class="footer-nav">
+    <a href="/veracruz/garage/001-rear-brake/" aria-current="page">#001 뒷 브레이크 패드 교환</a>
+    <a href="/veracruz/garage/002-engine-oil/">#002 엔진오일 교환 + 구동계 점검</a>
+    <a href="/veracruz/garage/">스쿠터 관리 전체</a>
+    <a href="/">VERACRUZ 홈</a>
+  </nav>
+</footer>
+
+</body>
+</html>

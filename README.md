@@ -1,7 +1,8 @@
-# 세훈의 블로그
+# VERACRUZ
 
-GitHub Pages(Jekyll, minima 테마)로 운영하는 블로그예요.
+베트남을 달리는 40대의 기록 — https://jshoony007.github.io
 
-- 글: `_posts/YYYY-MM-DD-제목.md`
-- 사진: `assets/images/`
-- 사이트 설정: `_config.yml`
+- `/` 홈(전체·라이딩·스쿠터 관리 필터)
+- `/veracruz/NN-slug/` 라이딩 기록
+- `/veracruz/garage/` 스쿠터 관리(정비 일지)
+- `/assets/veracruz/` 사진 (번호판·얼굴은 흐림 처리 후 업로드)
