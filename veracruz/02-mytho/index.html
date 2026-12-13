@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>베라크루즈 #2 — 미토 라이딩</title>
+<meta name="description" content="락미에우 대교 위, 장엄한 메콩을 가르며">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="VERACRUZ">
+<meta property="og:title" content="베라크루즈 #2 — 미토 라이딩">
+<meta property="og:description" content="락미에우 대교 위, 장엄한 메콩을 가르며">
+<meta property="og:image" content="https://jshoony007.github.io/assets/veracruz/ep02/00.jpg">
+<meta property="og:url" content="https://jshoony007.github.io/veracruz/02-mytho/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://jshoony007.github.io/veracruz/02-mytho/">
+<link rel="preload" as="image" href="/assets/veracruz/ep02/00.jpg">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Noto+Serif+KR:wght@400;700&display=swap');
+
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{font-family:'Noto Sans KR',sans-serif;background:#0a0d0f;color:#f0ece4;min-height:100vh;}
+
+  /* ── HERO ── */
+  .hero{position:relative;height:100vh;min-height:600px;overflow:hidden;display:flex;align-items:flex-end;padding-bottom:80px;}
+  .hero-bg{position:absolute;inset:0;background-image:url('/assets/veracruz/ep02/00.jpg');background-size:cover;background-position:center 40%;filter:brightness(0.38);}
+  .hero-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(10,13,15,0.98) 0%,rgba(10,13,15,0.3) 55%,transparent 100%);}
+  .hero-content{position:relative;z-index:2;max-width:900px;margin:0 auto;padding:0 40px;width:100%;}
+  .series-tag{display:inline-flex;align-items:center;gap:10px;margin-bottom:24px;}
+  .series-num{background:#1a6b8a;color:#7ecfea;font-size:10px;font-weight:700;letter-spacing:3px;padding:5px 14px;text-transform:uppercase;}
+  .series-title{font-size:11px;color:#3a5060;letter-spacing:2px;}
+  .hero-eyebrow{font-size:12px;letter-spacing:4px;color:#1a6b8a;text-transform:uppercase;margin-bottom:16px;font-weight:500;}
+  .hero-title{font-family:'Noto Serif KR',serif;font-size:clamp(40px,7vw,80px);font-weight:700;line-height:1.1;color:#f0ece4;margin-bottom:16px;}
+  .hero-title .accent{color:#7ecfea;}
+  .hero-sub{font-size:15px;color:#4a6070;margin-bottom:28px;line-height:1.7;}
+  .hero-meta{display:flex;gap:28px;flex-wrap:wrap;}
+  .meta-chip{display:flex;align-items:center;gap:8px;font-size:12px;color:#3a5060;border:0.5px solid #1a2d3a;padding:6px 14px;}
+  .meta-chip span{color:#7ecfea;font-weight:500;}
+
+  /* ── ROUTE MAP SECTION ── */
+  .route-section{max-width:900px;margin:0 auto;padding:70px 40px 40px;display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;}
+  .route-map{border:0.5px solid #1a2d3a;overflow:hidden;}
+  .route-map img{width:100%;display:block;filter:saturate(0.7);}
+  .route-info{}
+  .section-label{font-size:10px;letter-spacing:4px;text-transform:uppercase;color:#1a6b8a;margin-bottom:16px;font-weight:500;}
+  .route-title{font-family:'Noto Serif KR',serif;font-size:28px;font-weight:700;color:#d4e8f0;margin-bottom:20px;line-height:1.4;}
+  .route-stats{display:flex;flex-direction:column;gap:16px;margin-top:24px;}
+  .stat-row{display:flex;justify-content:space-between;align-items:center;border-bottom:0.5px solid #0f1d26;padding-bottom:14px;}
+  .stat-row:last-child{border-bottom:none;}
+  .stat-key{font-size:12px;color:#3a5060;letter-spacing:1px;}
+  .stat-val{font-size:14px;color:#7ecfea;font-weight:500;}
+
+  /* ── FULL WIDTH DIVIDER ── */
+  hr.divider{border:none;border-top:0.5px solid #0f1d26;}
+
+  /* ── SECTION BASE ── */
+  section{max-width:900px;margin:0 auto;padding:64px 40px;}
+  .intro-text{font-family:'Noto Serif KR',serif;font-size:21px;line-height:1.85;color:#c8dce8;margin-bottom:18px;}
+  .body-text{font-size:15px;line-height:1.95;color:#4a6070;margin-bottom:14px;}
+  .highlight{border-left:2px solid #1a6b8a;padding:18px 28px;margin:36px 0;background:rgba(26,107,138,0.06);}
+  .highlight p{font-family:'Noto Serif KR',serif;font-size:18px;line-height:1.8;color:#7ecfea;font-style:italic;}
+
+  /* ── PHOTO LAYOUTS ── */
+  .photo-grid{display:grid;gap:4px;margin:0;}
+  .grid-wide{grid-template-columns:1fr;}
+  .grid-2{grid-template-columns:1fr 1fr;}
+  .grid-3-left{grid-template-columns:2fr 1fr;}
+  .grid-3-right{grid-template-columns:1fr 2fr;}
+
+  .photo-item{position:relative;overflow:hidden;}
+  .photo-item.ratio-169{aspect-ratio:16/7;}
+  .photo-item.ratio-43{aspect-ratio:4/3;}
+  .photo-item.ratio-34{aspect-ratio:3/4;}
+  .photo-item.ratio-11{aspect-ratio:1/1;}
+  .photo-item.ratio-169-tall{aspect-ratio:16/9;}
+
+  .photo-item img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 0.6s ease;}
+  .photo-item:hover img{transform:scale(1.03);}
+  .photo-caption{position:absolute;bottom:0;left:0;right:0;background:linear-gradient(to top,rgba(10,13,15,0.88),transparent);padding:28px 16px 12px;font-size:12px;color:#7ecfea;opacity:0;transition:opacity 0.3s;letter-spacing:0.5px;}
+  .photo-item:hover .photo-caption{opacity:1;}
+
+  /* full-bleed photo strip */
+  .photo-strip{width:100%;margin:0;padding:0 0 4px;}
+
+  /* ── FOOD SECTION ── */
+  .food-grid{display:grid;grid-template-columns:3fr 2fr;gap:4px;margin:40px 0;}
+  .food-detail{display:flex;flex-direction:column;gap:4px;}
+
+  /* ── PRICE BADGE ── */
+  .price-badge{display:inline-flex;align-items:baseline;gap:6px;background:#0f1d26;border:0.5px solid #1a2d3a;padding:12px 20px;margin:20px 0;}
+  .price-num{font-family:'Noto Serif KR',serif;font-size:32px;font-weight:700;color:#7ecfea;}
+  .price-unit{font-size:12px;color:#3a5060;letter-spacing:1px;}
+  .price-note{font-size:12px;color:#3a5060;margin-top:4px;}
+
+  /* ── MEKONG SECTION ── */
+  .mekong-wrap{position:relative;margin:40px 0;}
+  .mekong-wrap img{width:100%;display:block;filter:brightness(0.75);}
+  .mekong-overlay{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;}
+  .mekong-quote{text-align:center;padding:24px 40px;background:rgba(10,13,15,0.72);border:0.5px solid #1a2d3a;max-width:500px;}
+  .mekong-quote p{font-family:'Noto Serif KR',serif;font-size:18px;line-height:1.8;color:#d4e8f0;}
+
+  /* ── STATS ── */
+  .stats-row{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#0f1d26;border:1px solid #0f1d26;margin:48px 0;}
+  .stat-box{background:#0a0d0f;padding:32px 20px;text-align:center;}
+  .stat-box .val{font-family:'Noto Serif KR',serif;font-size:40px;font-weight:700;color:#7ecfea;display:block;margin-bottom:8px;}
+  .stat-box .lbl{font-size:11px;letter-spacing:1px;color:#1a3a4a;}
+
+  /* ── FOOTER ── */
+  footer{text-align:center;padding:56px 40px;border-top:0.5px solid #0f1d26;}
+  .footer-logo{font-family:'Noto Serif KR',serif;font-size:22px;color:#1a6b8a;letter-spacing:5px;margin-bottom:6px;}
+  .footer-sub{font-size:11px;color:#1a2d3a;letter-spacing:3px;}
+  .footer-nav{display:flex;justify-content:center;gap:32px;margin-top:24px;}
+  .footer-nav a{font-size:11px;color:#1a3a4a;text-decoration:none;letter-spacing:1px;}
+  .footer-nav a:hover{color:#7ecfea;}
+
+  @media(max-width:640px){
+    .route-section{grid-template-columns:1fr;}
+    .grid-2,.grid-3-left,.grid-3-right,.food-grid{grid-template-columns:1fr;}
+    .stats-row{grid-template-columns:1fr;}
+    .hero-title{font-size:40px;}
+  }
+
+  @media print{
+    body{background:white;color:#111;}
+    .hero{height:50vh;}
+    .hero-title{color:#111;}
+    .hero-sub,.body-text{color:#444;}
+    .stat-box{background:white;}
+  }
+
+  /* blog: footer nav */
+  .footer-nav{display:flex;justify-content:center;gap:12px 32px;flex-wrap:wrap;margin-top:24px;}
+  .footer-nav a{font-size:12px;color:#3f7f99;text-decoration:none;letter-spacing:1px;padding:6px 2px;}
+  .footer-nav a:hover,.footer-nav a[aria-current]{color:#7ecfea;}
+</style>
+</head>
+<body>
+
+<!-- ━━━ HERO ━━━ -->
+<div class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="series-tag">
+      <span class="series-num">VERACRUZ #2</span>
+      <span class="series-title">Vietnam Rider's Cruise</span>
+    </div>
+    <p class="hero-eyebrow">메콩을 느끼러 가다</p>
+    <h1 class="hero-title">미토<br><span class="accent">라이딩</span></h1>
+    <p class="hero-sub">락미에우 대교 위, 장엄한 메콩을 가르며</p>
+    <div class="hero-meta">
+      <div class="meta-chip">📅 <span>2026. 05. 24</span></div>
+      <div class="meta-chip">📍 <span>미토, 띠엔장성</span></div>
+      <div class="meta-chip">🛣️ 편도 <span>70km</span></div>
+      <div class="meta-chip">⏰ 출발 <span>05:05</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ━━━ ROUTE SECTION ━━━ -->
+<div class="route-section">
+  <div class="route-map">
+    <img loading="lazy" decoding="async" src="/assets/veracruz/ep02/01.jpg" alt="오늘의 루트">
+  </div>
+  <div class="route-info">
+    <p class="section-label">오늘의 루트</p>
+    <h2 class="route-title">호치민 →<br>미토</h2>
+    <div class="route-stats">
+      <div class="stat-row">
+        <span class="stat-key">출발</span>
+        <span class="stat-val">05:05 AM</span>
+      </div>
+      <div class="stat-row">
+        <span class="stat-key">편도 거리</span>
+        <span class="stat-val">70 km</span>
+      </div>
+      <div class="stat-row">
+        <span class="stat-key">예상 소요</span>
+        <span class="stat-val">1시간 44분</span>
+      </div>
+      <div class="stat-row">
+        <span class="stat-key">경유</span>
+        <span class="stat-val">QL50 · 락미에우</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<hr class="divider">
+
+<!-- ━━━ TEMPLE SECTION ━━━ -->
+<section>
+  <p class="section-label">빈짱사 — 메콩 투어의 중간 기착지</p>
+  <p class="intro-text">화려한 색채와 정교한 장식이 시선을 압도하는 곳,<br>불상 앞에서 가족의 건강을 빌어본다.</p>
+  <p class="body-text">
+    빈짱사는 메콩 투어 코스에 포함된 관광지지만, 직접 들어서니 규모와 완성도에 놀라게 된다.
+    도자기 조각으로 장식된 화려한 입구 문, 드넓은 정원을 가득 채운 나한상들, 그리고 황금빛 본전까지 —
+    베트남 남부 불교 건축의 정수를 보여준다.
+  </p>
+  <p class="body-text">
+    연꽃 사이로 우뚝 선 7층 석가탑 앞에서 잠시 멈췄다. 흙탕물 속에서 피어나는 연꽃처럼,
+    이 땅의 사람들은 강의 품 안에서 단단하게 살아가고 있었다.
+  </p>
+</section>
+
+<div style="max-width:900px;margin:0 auto;padding:0 40px;">
+  <div class="photo-grid grid-3-left">
+    <div class="photo-item ratio-43">
+      <img loading="lazy" decoding="async" src="/assets/veracruz/ep02/02.jpg" alt="미륵대불">
+      <div class="photo-caption">밝게 웃는 미륵대불 — 보는 것만으로도 마음이 가벼워진다</div>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:4px;">
+      <div class="photo-item ratio-43">
+        <img loading="lazy" decoding="async" src="/assets/veracruz/ep02/03.jpg" alt="빈짱사 입구">
+        <div class="photo-caption">도자기 조각으로 뒤덮인 입구 문</div>
+      </div>
+      <div class="photo-item ratio-43">
+        <img loading="lazy" decoding="async" src="/assets/veracruz/ep02/04.jpg" alt="석가탑">
+        <div class="photo-caption">연꽃 너머 7층 석가탑</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div style="max-width:900px;margin:4px auto 0;padding:0 40px 60px;">
+  <div class="photo-grid">
+    <div class="photo-item ratio-169">
+      <img loading="lazy" decoding="async" src="/assets/veracruz/ep02/05.jpg" alt="빈짱사 전경">
+      <div class="photo-caption">빈짱사 본전 전경 — 황금빛 장식과 불교 깃발이 어우러진 풍경</div>
+    </div>
+  </div>
+</div>
+
+<hr class="divider">
+
+<!-- ━━━ FOOD SECTION ━━━ -->
+<section>
+  <p class="section-label">후티우 미토 — 미토식 쌀국수</p>
+  <p class="intro-text">돼지뼈 육수에 굵은 면,<br>담백함과 시원함이 국물까지 마시게 한다.</p>
+
+  <div style="display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:4px;margin:40px 0 0;">
+    <div class="photo-item" style="aspect-ratio:3/4;">
+      <img loading="lazy" decoding="async" src="/assets/veracruz/ep02/06.jpg" alt="후티우 클로즈업">
+      <div class="photo-caption">후티우 미토 — 고수 향과 라임이 포인트</div>
+    </div>
+    <div class="photo-item" style="aspect-ratio:3/4;">
+      <img loading="lazy" decoding="async" src="/assets/veracruz/ep02/07.jpg" alt="로컬 식당 분위기">
+      <div class="photo-caption">길과 하나된 로컬 식당</div>
+    </div>
+    <div class="photo-item" style="aspect-ratio:3/4;">
+      <img loading="lazy" decoding="async" src="/assets/veracruz/ep02/08.jpg" alt="거스름돈">
+      <div class="photo-caption">10만동 내밀면 돌아오는 7만5천동</div>
+    </div>
+  </div>
+
+  <div class="price-badge">
+    <span class="price-num">25,000</span>
+    <span class="price-unit">동 · 약 1,400원</span>
+  </div>
+  <p class="price-note">호치민 7군의 절반 가격, 두 배의 맛</p>
+  <p class="price-note" style="margin-top:8px; color:#7ecfea;">10만동을 내밀었더니 돌아온 7만5천동, 베트남은 이 맛이지!</p>
+
+  <div class="highlight">
+    <p>"길과 식당의 일체화 —<br>국수를 빨아들이는 소리와 오토바이 엔진 소리의 묘한 조화"</p>
+  </div>
+
+  <p class="body-text">
+    빨간 플라스틱 의자, 길 위를 스치는 오토바이, 라임 한 쪽과 고추를 곁들인 뽀얀 국물.
+    미토에서 맞는 아침 식사는 그 자체로 완벽한 베트남 로컬의 풍경이었다.
+  </p>
+</section>
+
+<!-- 미토 시내 거리 -->
+<div style="max-width:900px;margin:0 auto;padding:0 40px 60px;">
+  <div class="photo-grid">
+    <div class="photo-item ratio-169-tall" style="aspect-ratio:16/7;">
+      <img loading="lazy" decoding="async" src="/assets/veracruz/ep02/09.jpg" alt="미토 시내">
+      <div class="photo-caption">여유로운 일요일의 미토 로컬 라이더들</div>
+    </div>
+  </div>
+</div>
+
+<hr class="divider">
+
+<!-- ━━━ MEKONG / BRIDGE SECTION ━━━ -->
+<section>
+  <p class="section-label">락미에우 대교 — 미토와 벤쩨를 잇다</p>
+  <p class="intro-text">사진으로는 담기지 않는<br>메콩의 장엄함이 있다.</p>
+  <p class="body-text">
+    락미에우 대교 위에서 내려다본 메콩강은 상상보다 훨씬 넓고 장대했다.
+    흙빛 강물 속에는 수천 킬로미터 상류의 히말라야에서부터 흘러온 양질의 영양분이 가득하고,
+    그 영양분이 메콩 델타를 동남아시아 최대의 옥토로 만든다.
+  </p>
+  <p class="body-text">
+    그 옥토가 키워낸 쌀, 과일, 새우 — 우리 식탁 위의 귀한 먹거리를 결국 이 흙탕물이 키운다는 사실이
+    다리 위에서 새삼 실감 났다.
+  </p>
+</section>
+
+<div style="max-width:900px;margin:0 auto;padding:0 40px 4px;">
+  <div class="photo-grid">
+    <div class="photo-item" style="aspect-ratio:21/9;">
+      <img loading="lazy" decoding="async" src="/assets/veracruz/ep02/10.jpg" alt="메콩강 전경">
+      <div class="photo-caption">락미에우 대교 위에서 바라본 메콩강 — 미토 도심과 화물선들</div>
+    </div>
+  </div>
+</div>
+<div style="max-width:900px;margin:0 auto;padding:0 40px 64px;">
+  <div class="photo-grid">
+    <div class="photo-item" style="aspect-ratio:21/9;">
+      <img loading="lazy" decoding="async" src="/assets/veracruz/ep02/00.jpg" alt="락미에우 대교">
+      <div class="photo-caption">락미에우 사장교 위를 달리며 — 메콩의 바람이 온몸을 감쌌다</div>
+    </div>
+  </div>
+</div>
+
+<hr class="divider">
+
+<!-- ━━━ STATS ━━━ -->
+<section>
+  <div class="stats-row">
+    <div class="stat-box">
+      <span class="val">05:05</span>
+      <span class="lbl">새벽 출발</span>
+    </div>
+    <div class="stat-box">
+      <span class="val">70km</span>
+      <span class="lbl">편도 거리</span>
+    </div>
+    <div class="stat-box">
+      <span class="val">25,000₫</span>
+      <span class="lbl">후티우 한 그릇</span>
+    </div>
+  </div>
+
+  <div class="highlight">
+    <p>"흙탕물 속 양질의 영양분은 메콩 델타를 옥토로 만들고,<br>그 옥토가 우리의 귀한 먹거리를 키운다"</p>
+  </div>
+
+  <p class="body-text">
+    메콩을 느끼기 위해 떠난 이번 여정. 새벽 다섯 시의 어둠 속을 뚫고 달려온 70킬로미터가
+    한 줄의 문장처럼 선명하게 남는다.<br>베라크루즈의 두 번째 기록, 미토에서 마무리한다.
+  </p>
+</section>
+
+<!-- ━━━ FOOTER ━━━ -->
+<footer>
+  <div class="footer-logo"><a href="/veracruz/" style="color:inherit;text-decoration:none;">VERACRUZ</a></div>
+  <div class="footer-sub">Vietnam Rider's Cruise · 2026</div>
+  <div class="footer-nav">
+    <a href="/veracruz/01-caibe/">#1 까이베 수상시장 · 메콩델타</a>
+    <a href="/veracruz/02-mytho/" aria-current="page">#2 미토 라이딩 · 메콩델타</a>
+    <a href="/veracruz/03-golf/">#3 재기의 날 · 도심</a>
+    <a href="/veracruz/">전체 기록</a>
+  </div>
+</footer>
+
+</body>
+</html>
