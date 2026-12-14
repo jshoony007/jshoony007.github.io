@@ -24,7 +24,7 @@
   --mono:'DM Mono',monospace; --sans:'Noto Sans KR',sans-serif; --display:'Bebas Neue',sans-serif;
 }
 *{margin:0;padding:0;box-sizing:border-box;}
-body{font-family:var(--sans);background:var(--bg);color:var(--text);}
+body{font-family:var(--sans);background:var(--bg);color:var(--text);word-break:keep-all;}
 a{color:inherit;}
 
 .site-header{background:var(--text);padding:12px 40px;display:flex;align-items:center;gap:16px;}
@@ -64,7 +64,7 @@ a{color:inherit;}
 .card img{display:block;width:100%;height:auto;}
 .card-body{padding:18px 22px 20px;}
 .card-tag{font-family:var(--mono);font-size:10px;letter-spacing:2px;color:var(--accent);text-transform:uppercase;margin-bottom:6px;}
-.card h3{font-size:20px;font-weight:700;line-height:1.4;margin-bottom:8px;}
+.card h3{font-size:20px;font-weight:700;line-height:1.4;margin-bottom:8px;text-wrap:balance;}
 .card p{font-size:13px;line-height:1.7;color:var(--text2);margin-bottom:12px;}
 .chips{display:flex;flex-wrap:wrap;gap:8px;}
 .chip{background:var(--bg2);border:1px solid var(--border);color:var(--text2);font-family:var(--mono);font-size:10px;letter-spacing:1px;padding:4px 10px;border-radius:2px;}
@@ -119,7 +119,7 @@ footer{background:var(--text);padding:28px 40px;display:flex;flex-wrap:wrap;alig
 <div class="stats-row">
   <div class="stat-item">
     <div class="stat-label">정비 기록</div>
-    <div class="stat-value">2<span class="stat-unit">건</span></div>
+    <div class="stat-value">3<span class="stat-unit">건</span></div>
   </div>
   <div class="stat-item">
     <div class="stat-label">총 수리비</div>
@@ -173,6 +173,21 @@ footer{background:var(--text);padding:28px 40px;display:flex;flex-wrap:wrap;alig
       </div>
     </a>
 
+    <div class="gap"><div>+47일 뒤</div></div>
+
+    <a class="entry" href="/veracruz/garage/003-wash/">
+      <div class="odo"><b>—</b><span>KM 미기록</span></div>
+      <div class="card">
+        <img src="/assets/veracruz/garage/003/07.jpg" width="1600" height="720" alt="세차를 마치고 반짝이는 검은 Honda Vision" loading="lazy" decoding="async">
+        <div class="card-body">
+          <div class="card-tag">#003 · 2026.08.30 · Wash</div>
+          <h3>세차 — 뽀얗게 다시 태어난 바이크</h3>
+          <p>공압식 거치대에 세워 고압수로 애벌 세차, 버블샴푸, 손으로 구석구석 묵은 때 제거, 고압수 마무리까지. 입고부터 20분 남짓.</p>
+          <div class="chips"><span class="chip hot">35,000 동</span><span class="chip">세차</span><span class="chip">5단계</span></div>
+        </div>
+      </div>
+    </a>
+
     <div class="gap"><div>다음 정비까지</div></div>
 
     <div class="entry next">
@@ -195,6 +210,7 @@ footer{background:var(--text);padding:28px 40px;display:flex;flex-wrap:wrap;alig
   <nav class="footer-nav">
     <a href="/veracruz/garage/001-rear-brake/">#001 뒷 브레이크 패드 교환</a>
     <a href="/veracruz/garage/002-engine-oil/">#002 엔진오일 교환 + 구동계 점검</a>
+    <a href="/veracruz/garage/003-wash/">#003 세차</a>
     <a href="/">VERACRUZ 홈</a>
   </nav>
 </footer>
