@@ -172,7 +172,7 @@ footer{background:var(--text);padding:28px 40px;display:flex;flex-wrap:wrap;alig
 .trans span{display:block;font-family:var(--mono);font-size:9px;letter-spacing:2px;color:#8a8478;text-transform:uppercase;margin-bottom:6px;}
 .steps-2{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-bottom:16px;align-items:start;}
 .steps-3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:16px;align-items:start;}
-.tall-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:16px;margin-bottom:16px;align-items:stretch;}
+.tall-row{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:16px;margin-bottom:16px;align-items:stretch;}
 .tall-note{background:var(--text);border-radius:6px;padding:24px 24px 22px;color:#fff;display:flex;flex-direction:column;justify-content:center;}
 .tall-note .step-num{color:var(--accent2);}
 .tall-note .step-title{font-size:20px;color:#fff;margin-bottom:8px;}
@@ -186,7 +186,7 @@ footer{background:var(--text);padding:28px 40px;display:flex;flex-wrap:wrap;alig
 @media(max-width:860px){
   .greet,.wide-step{grid-template-columns:1fr;}
   .steps-3{grid-template-columns:repeat(2,1fr);}
-  .tall-row{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);}
+  .tall-row{grid-template-columns:minmax(0,260px) minmax(0,1fr);}
 }
 @media(max-width:700px){
   .steps-2,.steps-3,.tall-row{grid-template-columns:1fr;}
@@ -422,7 +422,7 @@ footer{background:var(--text);padding:28px 40px;display:flex;flex-wrap:wrap;alig
       </div>
       <div class="memo-item">
         <div class="memo-dot"></div>
-        <div>새 뒷타이어는 Cheng Shin. 투어 전 오일을 갈았던 Tân Phước에서 교체했다.</div>
+        <div>새 뒷타이어는 Cheng Shin. 투어 전 오일을 갈았던 <span style="white-space:nowrap">Tân Phước</span>에서 교체했다.</div>
       </div>
       <div class="memo-item">
         <div class="memo-dot"></div>
