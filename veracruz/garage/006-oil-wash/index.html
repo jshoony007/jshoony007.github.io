@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>스쿠터 관리 — 엔진오일 교환 + 세차, 새 차 만들기 | VERACRUZ</title>
+<meta name="description" content="엔진오일 교환 + 세차 · 2026.12.19 · 총 165,000동 · 폐유 빼고 새 오일, 애벌부터 에어건 물기 제거까지">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="VERACRUZ">
+<meta property="og:title" content="스쿠터 관리 — 엔진오일 교환 + 세차, 새 차 만들기 | VERACRUZ">
+<meta property="og:description" content="엔진오일 교환 + 세차 · 2026.12.19 · 총 165,000동 · 폐유 빼고 새 오일, 애벌부터 에어건 물기 제거까지">
+<meta property="og:image" content="https://jshoony007.github.io/assets/veracruz/garage/006/06.jpg">
+<meta property="og:url" content="https://jshoony007.github.io/veracruz/garage/006-oil-wash/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://jshoony007.github.io/veracruz/garage/006-oil-wash/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=DM+Mono:wght@400;500&family=Bebas+Neue&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg:#f4f1eb; --bg2:#eceae3; --surface:#ffffff; --border:#d8d4c8;
+  --text:#1a1814; --text2:#6b6558; --text3:#9a9388;
+  --accent:#e8620a; --accent2:#f5a623; --accent-light:#fff3e8;
+  --green:#2d7a4f; --green-light:#e8f5ee;
+  --blue:#1a3d6e; --blue-light:#e8f0fa;
+  --mono:'DM Mono',monospace; --sans:'Noto Sans KR',sans-serif; --display:'Bebas Neue',sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:var(--sans);background:var(--bg);color:var(--text);word-break:keep-all;overflow-wrap:break-word;}
+h1,h2,h3,.hero-main,.step-title,.after-title,.price-big{text-wrap:balance;}
+p,.step-desc,.memo-item,.lead,.after-desc{text-wrap:pretty;}
+img{display:block;width:100%;height:auto;}
+
+.site-header{background:var(--text);padding:12px 40px;display:flex;align-items:center;gap:16px;}
+.site-header a{text-decoration:none;}
+.site-logo{font-family:var(--display);font-size:22px;letter-spacing:4px;color:#fff;}
+.site-divider{width:1px;height:18px;background:#444;}
+.site-section{font-family:var(--mono);font-size:11px;letter-spacing:2px;color:var(--accent2);text-transform:uppercase;}
+
+.hero{background:#2a1a0c;padding:48px 40px 40px;position:relative;overflow:hidden;}
+.hero::before{content:'OIL+WASH';position:absolute;right:-10px;top:-10px;font-family:var(--display);font-size:120px;color:rgba(255,255,255,0.05);letter-spacing:8px;pointer-events:none;white-space:nowrap;}
+.hero-tag{display:inline-block;background:var(--blue);color:#fff;font-family:var(--mono);font-size:10px;letter-spacing:3px;padding:4px 12px;border-radius:2px;margin-bottom:16px;text-transform:uppercase;}
+.hero-title{font-size:13px;color:rgba(255,255,255,0.5);letter-spacing:1px;margin-bottom:4px;}
+.hero-main{font-family:var(--display);font-size:48px;letter-spacing:2px;color:#fff;line-height:1.15;margin-bottom:6px;font-weight:400;}
+.hero-main span{color:var(--accent2);}
+.hero-sub{font-size:11px;color:rgba(255,255,255,0.4);letter-spacing:2px;font-family:var(--mono);}
+
+.tour-banner{background:var(--accent);padding:14px 40px;display:flex;align-items:center;gap:16px;}
+.tour-icon{font-size:18px;}
+.tour-text{font-family:var(--mono);font-size:11px;letter-spacing:2px;color:#fff;text-transform:uppercase;}
+.tour-route{font-size:13px;font-weight:700;color:#fff;margin-left:auto;}
+
+.stats-row{background:var(--text);display:flex;padding:0 40px;}
+.stat-item{padding:20px 32px 20px 0;border-right:1px solid #333;margin-right:32px;flex-shrink:0;}
+.stat-item:last-child{border-right:none;}
+.stat-label{font-family:var(--mono);font-size:9px;letter-spacing:2px;color:var(--text3);text-transform:uppercase;margin-bottom:4px;}
+.stat-value{font-family:var(--display);font-size:28px;letter-spacing:2px;color:var(--accent2);}
+.stat-unit{font-size:11px;color:#8a8478;font-family:var(--mono);margin-left:4px;}
+.stat-note{font-size:10px;color:#6f6a60;font-family:var(--mono);margin-top:2px;}
+
+.main{max-width:1100px;margin:0 auto;padding:40px;}
+
+.section-divider{display:flex;align-items:center;gap:16px;margin-bottom:28px;}
+.divider-label{font-family:var(--display);font-size:18px;letter-spacing:3px;color:var(--text);white-space:nowrap;}
+.divider-line{flex:1;height:1px;background:var(--border);}
+.divider-num{font-family:var(--mono);font-size:10px;color:var(--text3);letter-spacing:2px;}
+
+/* 입고 */
+.arrive{display:grid;grid-template-columns:1.7fr 1fr;gap:24px;margin-bottom:40px;align-items:start;}
+.photo-card{background:var(--surface);border:1px solid var(--border);border-radius:6px;overflow:hidden;}
+.photo-cap{padding:12px 16px;font-family:var(--mono);font-size:10px;letter-spacing:1px;color:var(--text3);border-top:1px solid var(--border);}
+.note-card{background:var(--text);border-radius:6px;padding:22px 22px 20px;color:#fff;}
+.note-label{font-family:var(--mono);font-size:9px;letter-spacing:2px;color:#8a8478;text-transform:uppercase;margin-bottom:8px;}
+.note-time{font-family:var(--display);font-size:34px;letter-spacing:3px;color:var(--accent2);line-height:1;}
+.lead{font-size:14px;line-height:1.85;color:#d8d4c8;margin-top:14px;padding-top:14px;border-top:1px solid #333;}
+
+/* 과정 */
+.steps-grid-top{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:16px;}
+.steps-grid-bot{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-bottom:40px;}
+.step-card{background:var(--surface);border:1px solid var(--border);border-radius:6px;overflow:hidden;position:relative;}
+.step-body{padding:13px 14px 15px;}
+.step-num{font-family:var(--mono);font-size:9px;letter-spacing:2px;color:var(--accent);margin-bottom:3px;text-transform:uppercase;}
+.step-num.b{color:var(--blue);}
+.step-title{font-size:14px;font-weight:700;margin-bottom:4px;}
+.step-desc{font-size:12px;color:var(--text2);line-height:1.65;}
+.step-bar{position:absolute;top:0;left:0;right:0;height:3px;background:var(--accent);z-index:1;}
+.step-bar.b{background:var(--blue);}
+
+/* 완성 */
+.after{background:var(--surface);border:1px solid var(--border);border-radius:6px;overflow:hidden;margin-bottom:40px;border-top:3px solid var(--green);}
+.after-body{padding:20px 24px 22px;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px;}
+.after-tag{font-family:var(--mono);font-size:10px;letter-spacing:2px;color:var(--green);text-transform:uppercase;}
+.after-title{font-size:20px;font-weight:700;flex:1 1 auto;}
+.after-desc{flex:0 0 100%;font-size:13px;line-height:1.75;color:var(--text2);}
+
+/* 비용 */
+.cost-section{display:grid;grid-template-columns:1.2fr 1fr;gap:24px;margin-bottom:24px;}
+.cost-card{background:var(--surface);border:1px solid var(--border);border-radius:6px;overflow:hidden;}
+.cost-card-header{background:var(--text);padding:14px 20px;}
+.cost-card-title{font-family:var(--mono);font-size:10px;letter-spacing:2px;color:var(--accent2);text-transform:uppercase;}
+.cost-body{padding:20px;}
+.cost-line{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid var(--bg2);font-size:13px;}
+.cost-line-name{color:var(--text2);}
+.cost-line-val{font-family:var(--mono);font-weight:500;white-space:nowrap;}
+.cost-total{display:flex;justify-content:space-between;align-items:center;padding:14px 0 0;border-top:2px solid var(--accent);margin-top:4px;}
+.cost-total-label{font-size:12px;font-weight:700;letter-spacing:1px;}
+.cost-total-val{font-family:var(--display);font-size:30px;letter-spacing:1px;color:var(--accent);white-space:nowrap;}
+.memo-card{background:var(--surface);border:1px solid var(--border);border-radius:6px;padding:24px;}
+.memo-title{font-family:var(--mono);font-size:9px;letter-spacing:3px;color:var(--accent);text-transform:uppercase;margin-bottom:16px;}
+.memo-item{display:flex;gap:12px;padding:10px 0;border-bottom:1px solid var(--bg2);font-size:13px;color:var(--text2);line-height:1.6;}
+.memo-item:last-child{border-bottom:none;}
+.memo-dot{width:6px;height:6px;background:var(--green);border-radius:50%;flex-shrink:0;margin-top:7px;}
+
+.price-punch{background:var(--accent);border-radius:6px;padding:28px 32px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;margin-bottom:8px;}
+.price-label{font-family:var(--mono);font-size:11px;letter-spacing:3px;color:#fff;text-transform:uppercase;opacity:.85;}
+.price-big{font-family:var(--display);font-size:64px;letter-spacing:2px;color:#fff;line-height:1;font-weight:400;}
+.price-big small{font-family:var(--sans);font-size:22px;font-weight:700;margin-left:6px;letter-spacing:0;}
+
+footer{background:var(--text);padding:28px 40px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;row-gap:14px;}
+.footer-logo{font-family:var(--display);font-size:18px;letter-spacing:4px;color:#fff;text-decoration:none;}
+.footer-series{font-family:var(--mono);font-size:10px;letter-spacing:2px;color:#6f6a60;}
+.footer-ready{font-family:var(--mono);font-size:10px;letter-spacing:1px;color:#5cb886;}
+.footer-nav{flex:0 0 100%;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 28px;border-top:1px solid #333;margin-top:6px;padding-top:16px;}
+.footer-nav a{font-family:var(--mono);font-size:11px;letter-spacing:1px;color:#8a8478;text-decoration:none;padding:4px 0;}
+.footer-nav a:hover,.footer-nav a[aria-current]{color:var(--accent2);}
+
+@media(max-width:860px){
+  .steps-grid-top{grid-template-columns:repeat(2,1fr);}
+  .arrive,.cost-section{grid-template-columns:1fr;}
+}
+@media(max-width:700px){
+  .site-header{padding:12px 20px;flex-wrap:wrap;gap:8px 16px;}
+  .hero{padding:36px 20px 30px;}
+  .hero-main{font-size:36px;}
+  .hero::before{font-size:90px;}
+  .tour-banner{flex-wrap:wrap;padding:14px 20px;}
+  .tour-route{margin-left:0;width:100%;}
+  .stats-row{flex-wrap:wrap;padding:0 20px;}
+  .stat-item{padding:14px 20px 14px 0;margin-right:20px;border-right:none;}
+  .main{padding:28px 20px;}
+  .steps-grid-top,.steps-grid-bot{grid-template-columns:1fr;}
+  .price-punch{padding:24px 22px;}
+  .price-big{font-size:52px;}
+  footer{flex-direction:column;padding:24px 20px;text-align:center;}
+}
+
+/* 엔진오일: 가로 사진 두 장 + 세로 사진 한 장, 자르지 않음 */
+.oil-grid{display:grid;grid-template-columns:2.3fr 1fr;gap:16px;margin-bottom:40px;align-items:start;}
+.oil-stack{display:flex;flex-direction:column;gap:16px;}
+.cost-line-sub{display:block;font-size:11px;color:var(--text3);margin-top:2px;}
+@media(max-width:700px){.oil-grid{grid-template-columns:1fr;}.oil-grid .portrait{max-width:420px;margin:0 auto;width:100%;}}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <a class="site-logo" href="/">VERACRUZ</a>
+  <div class="site-divider"></div>
+  <a class="site-section" href="/veracruz/garage/">스쿠터 관리 · Maintenance Log</a>
+</header>
+
+<section class="hero">
+  <span class="hero-tag">Maintenance Log #006 · Oil + Wash</span>
+  <div class="hero-title">Honda Vision 125cc</div>
+  <h1 class="hero-main">엔진오일 교환 + 세차 — <span>새 차 만들기</span></h1>
+  <div class="hero-sub">2026.12.19 &nbsp;·&nbsp; Tân Phước &nbsp;·&nbsp; HCMC</div>
+</section>
+
+<div class="tour-banner">
+  <span class="tour-icon">🛢️</span>
+  <span class="tour-text">오일 + 세차 데이 · Oil &amp; Wash Day</span>
+  <span class="tour-route">폐유 배출 → 새 오일 → 애벌 → 거품 → 헹굼 → 에어건</span>
+</div>
+
+<div class="stats-row">
+  <div class="stat-item">
+    <div class="stat-label">날짜</div>
+    <div class="stat-value">2026.12.19</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-label">차종</div>
+    <div class="stat-value" style="font-size:20px;padding-top:6px;">Honda Vision</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-label">주행거리</div>
+    <div class="stat-value">—<span class="stat-unit">미기록</span></div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-label">총액</div>
+    <div class="stat-value">165,000<span class="stat-unit">동</span></div>
+    <div class="stat-note">오일 130,000 + 세차 35,000</div>
+  </div>
+</div>
+
+<main class="main">
+
+  <div class="section-divider">
+    <span class="divider-label">입고</span>
+    <div class="divider-line"></div>
+    <span class="divider-num">CHECK-IN</span>
+  </div>
+
+  <div class="arrive">
+    <figure class="photo-card">
+      <img src="/assets/veracruz/garage/006/01.jpg" width="1600" height="722" alt="Shell 간판이 걸린 Tân Phước 정비소 앞에 세운 바이크" decoding="async">
+      <figcaption class="photo-cap">01 · Tân Phước 정비소</figcaption>
+    </figure>
+    <div class="note-card">
+      <div class="note-label">오늘의 할 일</div>
+      <div class="note-time">OIL + WASH</div>
+      <p class="lead">오늘은 엔진오일을 교체하고 세차하는 날.<br>먼저 정비소에 들러 오일부터 갈고, 그다음 세차장으로 간다.</p>
+    </div>
+  </div>
+
+  <div class="section-divider">
+    <span class="divider-label">엔진오일 교환</span>
+    <div class="divider-line"></div>
+    <span class="divider-num">OIL CHANGE</span>
+  </div>
+
+  <div class="oil-grid">
+    <div class="oil-stack">
+      <div class="step-card">
+        <div class="step-bar"></div>
+        <img loading="lazy" decoding="async" src="/assets/veracruz/garage/006/02.jpg" width="1600" height="720" alt="엔진 아래 받친 통으로 검은 폐유가 빠지는 모습">
+        <div class="step-body">
+          <div class="step-num">STEP 01 · 폐유 배출</div>
+          <div class="step-title">묵은 오일부터 빼내고</div>
+          <div class="step-desc">엔진 아래에 통을 받치고 폐유를 남김없이 빼낸다.</div>
+        </div>
+      </div>
+      <div class="step-card">
+        <div class="step-bar"></div>
+        <img loading="lazy" decoding="async" src="/assets/veracruz/garage/006/04.jpg" width="1600" height="720" alt="정비소 선반에 줄지어 선 노란 Shell Advance 오일 병">
+        <div class="step-body">
+          <div class="step-num">SHELF · 정비소 선반</div>
+          <div class="step-title">노란 오일 병이 줄지어</div>
+          <div class="step-desc">선반 가득 Shell Advance AX5 15W-40 병이 서 있다.</div>
+        </div>
+      </div>
+    </div>
+    <div class="step-card portrait">
+      <div class="step-bar"></div>
+      <img loading="lazy" decoding="async" src="/assets/veracruz/garage/006/03.jpg" width="720" height="1600" alt="깔때기를 대고 노란 병의 새 엔진오일을 붓는 모습">
+      <div class="step-body">
+        <div class="step-num">STEP 02 · 새 오일</div>
+        <div class="step-title">새 엔진오일로 교환</div>
+        <div class="step-desc">깔때기를 대고 새 오일을 채우면 오일 교환 끝.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-divider">
+    <span class="divider-label">세차</span>
+    <div class="divider-line"></div>
+    <span class="divider-num">WASH</span>
+  </div>
+
+  <div class="steps-grid-top">
+    <div class="step-card">
+      <div class="step-bar b"></div>
+      <img loading="lazy" decoding="async" src="/assets/veracruz/garage/006/05.jpg" width="1600" height="720" alt="세차장 세차대에 바이크를 올리는 모습">
+      <div class="step-body">
+        <div class="step-num b">STEP 01 · 올리기</div>
+        <div class="step-title">세차대에 바이크를 올리고</div>
+        <div class="step-desc">세차장에 들어가 바이크를 세차대에 올린다.</div>
+      </div>
+    </div>
+    <div class="step-card">
+      <div class="step-bar b"></div>
+      <img loading="lazy" decoding="async" src="/assets/veracruz/garage/006/06.jpg" width="1600" height="720" alt="하얀 거품을 뒤집어쓴 바이크들">
+      <div class="step-body">
+        <div class="step-num b">STEP 02 · 애벌 + 거품</div>
+        <div class="step-title">애벌 세차, 그리고 거품 세차</div>
+        <div class="step-desc">물로 한 번 애벌하고, 차체 전체를 하얀 거품으로 덮는다.</div>
+      </div>
+    </div>
+    <div class="step-card">
+      <div class="step-bar b"></div>
+      <img loading="lazy" decoding="async" src="/assets/veracruz/garage/006/07.jpg" width="1600" height="720" alt="물줄기로 거품을 헹궈 내는 모습">
+      <div class="step-body">
+        <div class="step-num b">STEP 03 · 헹굼</div>
+        <div class="step-title">물줄기로 거품을 헹구고</div>
+        <div class="step-desc">거품을 위에서부터 차례로 씻어 내린다.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="steps-grid-bot">
+    <div class="step-card">
+      <div class="step-bar b"></div>
+      <img loading="lazy" decoding="async" src="/assets/veracruz/garage/006/08.jpg" width="1600" height="720" alt="바닥에 남은 거품까지 헹궈 내는 세차장 안">
+      <div class="step-body">
+        <div class="step-num b">STEP 03 · 헹굼</div>
+        <div class="step-title">바퀴 아래까지 말끔히</div>
+        <div class="step-desc">바퀴와 차체 아래에 남은 거품까지 헹궈 낸다.</div>
+      </div>
+    </div>
+    <div class="step-card">
+      <div class="step-bar b"></div>
+      <img loading="lazy" decoding="async" src="/assets/veracruz/garage/006/09.jpg" width="1600" height="720" alt="세차장 밖에서 에어건과 천으로 물기를 걷어 내는 모습">
+      <div class="step-body">
+        <div class="step-num b">STEP 04 · 에어건</div>
+        <div class="step-title">에어건으로 물기를 날리면 끝</div>
+        <div class="step-desc">마지막으로 에어건으로 구석구석 물기를 날려 보낸다.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-divider">
+    <span class="divider-label">완성</span>
+    <div class="divider-line"></div>
+    <span class="divider-num">AFTER</span>
+  </div>
+
+  <figure class="after">
+    <img loading="lazy" decoding="async" src="/assets/veracruz/garage/006/10.jpg" width="1600" height="720" alt="세차를 마친 바이크 앞에서 세차비 35,000동을 들고 있는 손">
+    <figcaption class="after-body">
+      <span class="after-tag">Done</span>
+      <span class="after-title">새 차 만들기 끝</span>
+      <span class="after-desc">세차비는 2만, 1만, 5천동 지폐 석 장. 오일도 새것, 차체도 새것이다.</span>
+    </figcaption>
+  </figure>
+
+  <div class="section-divider">
+    <span class="divider-label">비용 &amp; 메모</span>
+    <div class="divider-line"></div>
+    <span class="divider-num">COST &amp; MEMO</span>
+  </div>
+
+  <div class="cost-section">
+    <div class="cost-card">
+      <div class="cost-card-header">
+        <span class="cost-card-title">💰 비용 내역</span>
+      </div>
+      <div class="cost-body">
+        <div class="cost-line">
+          <span class="cost-line-name">엔진오일 교환<span class="cost-line-sub">폐유 배출 · 새 오일 · Tân Phước</span></span>
+          <span class="cost-line-val">130,000 동</span>
+        </div>
+        <div class="cost-line">
+          <span class="cost-line-name">세차<span class="cost-line-sub">애벌 · 거품 · 헹굼 · 에어건</span></span>
+          <span class="cost-line-val">35,000 동</span>
+        </div>
+        <div class="cost-total">
+          <span class="cost-total-label">TOTAL</span>
+          <span class="cost-total-val">165,000 동</span>
+        </div>
+      </div>
+    </div>
+    <div class="memo-card">
+      <div class="memo-title">📝 정비 메모</div>
+      <div class="memo-item">
+        <div class="memo-dot"></div>
+        <div>오일은 정비소, 세차는 세차장. 두 군데를 돌아 하루에 끝냈다.</div>
+      </div>
+      <div class="memo-item">
+        <div class="memo-dot"></div>
+        <div>세차는 올리기, 애벌, 거품, 헹굼, 에어건까지 다섯 단계.</div>
+      </div>
+      <div class="memo-item">
+        <div class="memo-dot"></div>
+        <div>이번에는 주행거리를 기록하지 않았다.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="price-punch">
+    <span class="price-label">총액 · Total</span>
+    <span class="price-big">165,000<small>동!</small></span>
+  </div>
+
+</main>
+
+<footer>
+  <a class="footer-logo" href="/">VERACRUZ</a>
+  <div class="footer-series">Maintenance Log #006 · 2026.12.19</div>
+  <div class="footer-ready">오일 교환 · 세차 완료 ✓</div>
+  <nav class="footer-nav">
+    <a href="/veracruz/garage/001-rear-brake/">#001 뒷 브레이크 패드 교환</a>
+    <a href="/veracruz/garage/002-engine-oil/">#002 엔진오일 교환 + 구동계 점검</a>
+    <a href="/veracruz/garage/003-warning-light/">#003 엔진 경고등 수리</a>
+    <a href="/veracruz/garage/004-rear-tire/">#004 뒷타이어 교체</a>
+    <a href="/veracruz/garage/005-wash/">#005 세차</a>
+    <a href="/veracruz/garage/006-oil-wash/" aria-current="page">#006 엔진오일 교환 + 세차</a>
+    <a href="/veracruz/garage/">스쿠터 관리 전체</a>
+    <a href="/">VERACRUZ 홈</a>
+  </nav>
+</footer>
+
+</body>
+</html>
