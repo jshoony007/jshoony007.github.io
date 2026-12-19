@@ -58,8 +58,8 @@
   .card{display:flex;flex-direction:column;background:#0c0f0c;border:1px solid #171b17;border-top:2px solid var(--c);
     text-decoration:none;transition:transform .35s,border-color .35s,box-shadow .35s;}
   .card:hover{transform:translateY(-4px);border-color:var(--c);box-shadow:0 14px 34px rgba(0,0,0,.45);}
-  /* 사진은 자르지 않고 원본 비율 그대로 */
-  .card img{display:block;width:100%;height:auto;filter:brightness(.72);transition:filter .35s;}
+  /* 홈 카드 썸네일은 모두 같은 높이(20:9)로 맞춤. 글 안의 사진은 원본 비율 그대로 */
+  .card img{display:block;width:100%;height:auto;aspect-ratio:20/9;object-fit:cover;object-position:50% 50%;filter:brightness(.72);transition:filter .35s;}
   .card:hover img{filter:brightness(.98);}
   .card-body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:10px;flex:1;}
   .badges{display:flex;gap:8px;align-items:center;flex-wrap:wrap;}
@@ -67,6 +67,9 @@
   .cat{font-size:10px;letter-spacing:2px;color:#6f6b62;text-transform:uppercase;}
   .card h3{font-family:'Noto Serif KR',serif;font-size:22px;line-height:1.35;font-weight:700;color:#f0ece4;}
   .card .sub{font-size:13px;line-height:1.7;color:#8f8b80;}
+  .card h3,.card .sub{word-break:keep-all;overflow-wrap:break-word;}
+  .card h3{text-wrap:balance;}
+  .card .sub{text-wrap:pretty;}
   .meta{margin-top:auto;padding-top:12px;border-top:1px solid #151915;display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12px;color:#7d796f;}
   .meta b{color:var(--c);font-weight:500;}
   .tags{display:flex;gap:6px;flex-wrap:wrap;}
