@@ -79,6 +79,10 @@
   .row.solo{max-width:360px;margin-left:auto;margin-right:auto;}
   .row.solo figure{flex:1 1 auto;width:100%;}
 
+  /* ── VIDEO: 원본 비율, 눌러야 재생 ── */
+  figure video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#000;}
+  .video-tag{display:inline-block;font-size:10px;font-weight:700;letter-spacing:2px;color:var(--c);background:var(--c-deep);padding:2px 7px;margin-right:8px;vertical-align:1px;}
+
   /* ── PRICE BADGE ── */
   .price-badge{display:inline-flex;align-items:baseline;gap:8px;background:#10141c;border:0.5px solid #2b3548;padding:12px 20px;margin:8px 0 6px;}
   .price-num{font-family:'Noto Serif KR',serif;font-size:32px;font-weight:700;color:var(--c);}
@@ -236,10 +240,24 @@
       <figcaption>여기만 해도 관광지로 조성되어 있어 더위를 식히기에 좋다</figcaption>
     </figure>
   </div>
-  <div class="row end-gap">
+  <div class="row">
     <figure style="--ar:2.222">
       <img loading="lazy" decoding="async" src="/assets/veracruz/ep07/05.jpg" width="1600" height="720" alt="전통 의상을 입은 두 연주자가 돌로 만든 대형 실로폰을 두드리는 모습">
       <figcaption>이곳은 돌이 특색, 돌로 만든 대형 실로폰으로 아름다운 음악을 들려준 뮤지션</figcaption>
+    </figure>
+  </div>
+  <div class="row end-gap">
+    <figure style="--ar:1.782">
+      <video controls playsinline preload="none" width="1112" height="624" poster="/assets/veracruz/ep07/v1-poster.jpg" aria-label="HỒN XƯA 무대에서 돌로 만든 대형 실로폰을 연주하는 영상">
+        <source src="/assets/veracruz/ep07/v1.mp4" type="video/mp4">
+      </video>
+      <figcaption><span class="video-tag">VIDEO</span>돌 실로폰 연주 ①</figcaption>
+    </figure>
+    <figure style="--ar:1.782">
+      <video controls playsinline preload="none" width="1112" height="624" poster="/assets/veracruz/ep07/v2-poster.jpg" aria-label="HỒN XƯA 무대에서 돌로 만든 대형 실로폰을 이어서 연주하는 영상">
+        <source src="/assets/veracruz/ep07/v2.mp4" type="video/mp4">
+      </video>
+      <figcaption><span class="video-tag">VIDEO</span>돌 실로폰 연주 ②</figcaption>
     </figure>
   </div>
 </div>
@@ -310,6 +328,14 @@
     <figure style="--ar:2.216">
       <img loading="lazy" decoding="async" src="/assets/veracruz/ep07/09.jpg" width="1600" height="722" alt="낮은 언덕 아래로 끝없이 펼쳐진 초록 논과 파란 하늘">
       <figcaption>성당으로 가는 길에 본 예쁜 논 뷰, 초록 파도</figcaption>
+    </figure>
+  </div>
+  <div class="row">
+    <figure style="--ar:1.778">
+      <video controls playsinline preload="none" width="1280" height="720" poster="/assets/veracruz/ep07/v3-poster.jpg" aria-label="낮은 언덕 아래 바람에 흔들리는 초록 논을 담은 영상">
+        <source src="/assets/veracruz/ep07/v3.mp4" type="video/mp4">
+      </video>
+      <figcaption><span class="video-tag">VIDEO</span>성당으로 가는 길에 만난 푸른 파도</figcaption>
     </figure>
   </div>
   <div class="row">
